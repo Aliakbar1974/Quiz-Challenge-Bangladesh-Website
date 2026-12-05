@@ -1,3 +1,61 @@
+
+**Level 1 — Batch 043 (50 unique headwords)**
+
+1. Haphazard
+2. Hasten
+3. Heed
+4. Heedless
+5. Heir
+6. Henceforth
+7. Hereditary
+8. Hindrance
+9. Hinge
+10. Hinterland
+11. Hollow
+12. Homeless
+13. Homonym
+14. Honorarium
+15. Hopeful
+16. Horrendous
+17. Hospitable
+18. Hospitality
+19. Hostility
+20. Humility
+21. Hurdle
+22. Hypnotic
+23. Hypothesis
+24. Iconic
+25. Ideal
+26. Idealism
+27. Idealistic
+28. Identifiable
+29. Identification
+30. Ideological
+31. Ideology
+32. Ignite
+33. Ignition
+34. Illegible
+35. Illiterate
+36. Illustrious
+37. Imbalance
+38. Imitate
+39. Imitation
+40. Immature
+41. Immense
+42. Immersive
+43. Impatience
+44. Impatient
+45. Impersonal
+46. Impolite
+47. Impoverished
+48. Imprecise
+49. Impressive
+50. Improper
+
+- Source: continuation of the H–I vocabulary sequence for the Level-01 library.
+- Duplicate control: terms already present in published Batches 001–042 were excluded from this selection.
+- This batch contains 150 English example sentences with Bengali translations.
+
 # Vocabulary Library — Master Duplicate Register
 
 **Level 1 — Batch 038 (50 unique headwords)**
