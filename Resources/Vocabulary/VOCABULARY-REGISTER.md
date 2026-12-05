@@ -930,3 +930,59 @@ Batch 040 contains 28 E-words, 5 E-based phrasal verbs, and 17 F-words. Eloquent
 50. Globalization
 
 Batch 041 contains 27 F-words, 5 F-based phrasal verbs, and 18 G-words. The selection follows the source list after Female. It was compared against the published Batch 001–040 page titles for exact headword and phrase duplicates. The historical register remains incomplete for Batches 012–037, so full historical deduplication still requires reconciliation.
+
+
+## Level 1 — Batch 042 (50 items)
+
+1. Glorious
+2. Goal
+3. Gossip
+4. Governance
+5. Grace
+6. Gradual
+7. Graduate
+8. Grain
+9. Grant
+10. Graphic
+11. Grateful
+12. Grocery
+13. Guarantee
+14. Guideline
+15. Guilt
+16. Guilty
+17. Habitat
+18. Handicap
+19. Handling
+20. Handy
+21. Harassment
+22. Hardship
+23. Harmful
+24. Harmony
+25. Harvest
+26. Headquarters
+27. Healing
+28. Healthy
+29. Heartbreaking
+30. Heating
+31. Heaven
+32. Helpless
+33. Heritage
+34. Heroic
+35. Hesitate
+36. Hidden
+37. Highway
+38. Historian
+39. Historic
+40. HIV
+41. Holder
+42. Homeland
+43. Honest
+44. Honor
+45. Gather up
+46. Give back
+47. Go on
+48. Guard against
+49. Head off
+50. Hook
+
+Batch 042 contains 16 G-words, 4 G-based phrasal verbs, 1 H-based phrasal verb, and 29 H-words. Gravity, Hierarchy, Hilarious, and Give away were excluded because they already occur in earlier published batches. Hook was included as the next source-list item to maintain the 50-item batch size. The historical register remains incomplete for Batches 012–037, so full historical deduplication still requires reconciliation.
