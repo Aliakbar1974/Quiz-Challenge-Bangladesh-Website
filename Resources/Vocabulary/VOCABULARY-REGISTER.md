@@ -1044,3 +1044,59 @@ Batch 041 contains 27 F-words, 5 F-based phrasal verbs, and 18 G-words. The sele
 50. Hook
 
 Batch 042 contains 16 G-words, 4 G-based phrasal verbs, 1 H-based phrasal verb, and 29 H-words. Gravity, Hierarchy, Hilarious, and Give away were excluded because they already occur in earlier published batches. Hook was included as the next source-list item to maintain the 50-item batch size. The historical register remains incomplete for Batches 012–037, so full historical deduplication still requires reconciliation.
+
+
+## Level 1 — Batch 044 (50 items)
+
+1. Improvise
+2. Inaccessible
+3. Inadequate
+4. Inadvertent
+5. Inalienable
+6. Inappropriate
+7. Inattentive
+8. Incapable
+9. Incapacitate
+10. Incapacity
+11. Inception
+12. Incinerate
+13. Incineration
+14. Inclusive
+15. Inclusivity
+16. Incompetent
+17. Incomplete
+18. Incomprehensible
+19. Inconsistency
+20. Inconsistent
+21. Inconvenience
+22. Inconvenient
+23. Incorrect
+24. Indecisive
+25. Indecision
+26. Indisputable
+27. Indistinct
+28. Individual
+29. Individuality
+30. Industrial
+31. Industrious
+32. Inequality
+33. Inexpensive
+34. Inexperience
+35. Inexperienced
+36. Inexplicable
+37. Infinite
+38. Inflation
+39. Influential
+40. Informal
+41. Informative
+42. Informed
+43. Inhabitant
+44. Inhale
+45. Inhibit
+46. Initial
+47. Initially
+48. Initiative
+49. Innovation
+50. Invaluable
+
+Batch 044 contains 50 I-words, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. The selection was checked against the published Batch 001–043 page titles for exact duplicates.
