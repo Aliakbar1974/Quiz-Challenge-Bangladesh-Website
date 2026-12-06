@@ -1156,3 +1156,59 @@ Batch 044 contains 50 I-words, each with Bengali meaning, synonyms, definition, 
 50. Mingle
 
 Batch 045 contains 50 J–M vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate terms were checked against the documented register and the known legacy exclusions. The historical register remains incomplete for Batches 012–037, so this is not a claim of complete library-wide deduplication.
+
+
+## Level 1 — Batch 046 (50 items)
+
+1. Mediocre
+2. Meditate
+3. Melancholy
+4. Melodious
+5. Melodrama
+6. Memorable
+7. Menial
+8. Mentor
+9. Mercenary
+10. Merit
+11. Metamorphosis
+12. Metaphor
+13. Meticulous
+14. Milestone
+15. Mimic
+16. Minimise
+17. Minute
+18. Mirage
+19. Mischievous
+20. Misconception
+21. Miserable
+22. Misfortune
+23. Misinterpret
+24. Misleading
+25. Mismanagement
+26. Misconduct
+27. Misery
+28. Misplace
+29. Misrepresent
+30. Moderate
+31. Modest
+32. Modify
+33. Momentum
+34. Monotonous
+35. Morale
+36. Morbid
+37. Mundane
+38. Mutual
+39. Myriad
+40. Naive
+41. Narrative
+42. Nasty
+43. Negate
+44. Negotiate
+45. Negligible
+46. Nervous
+47. Neutral
+48. Niche
+49. Nimble
+50. Noble
+
+Batch 046 contains 50 M–N vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate terms were checked against the documented register and known legacy exclusions. The historical register remains incomplete for Batches 012–037, so this is not a claim of complete library-wide deduplication.
