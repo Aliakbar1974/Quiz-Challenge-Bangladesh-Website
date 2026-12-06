@@ -1153,5 +1153,6 @@ Batch 044 contains 50 I-words, each with Bengali meaning, synonyms, definition, 
 47. Meager
 48. Mediate
 49. Memoir
+50. Mingle
 
 Batch 045 contains 50 J–M vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate terms were checked against the documented register and the known legacy exclusions. The historical register remains incomplete for Batches 012–037, so this is not a claim of complete library-wide deduplication.
