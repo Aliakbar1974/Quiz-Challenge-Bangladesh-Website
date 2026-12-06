@@ -1,3 +1,62 @@
+**Level 1 — Batch 048 (50 items)**
+
+1. Overboard
+2. Overcast
+3. Overcharge
+4. Overcrowded
+5. Overdue
+6. Overestimate
+7. Overflow
+8. Overhaul
+9. Overhead
+10. Overlap
+11. Overload
+12. Overlook
+13. Overpower
+14. Overrate
+15. Override
+16. Overseas
+17. Oversight
+18. Oversized
+19. Overstate
+20. Overtake
+21. Overthrow
+22. Overtime
+23. Overturn
+24. Overuse
+25. Overwhelm
+26. Overwhelming
+27. Overwork
+28. Owe
+29. Owing
+30. Oxidation
+31. Oxide
+32. Oxygen
+33. Ozone
+34. Pacemaker
+35. Pacifism
+36. Pacifist
+37. Pacify
+38. Pact
+39. Painstaking
+40. Palpable
+41. Pamper
+42. Pandemic
+43. Panel
+44. Parable
+45. Paradox
+46. Paradoxical
+47. Parallel
+48. Parameter
+49. Paraphrase
+50. Parasite
+
+- Source: continuation of the O–P vocabulary sequence for the Level-01 library.
+- Duplicate control: checked against the documented master register and Batch-047; historical register coverage for Batches 012–037 remains incomplete, so a full library-wide duplicate audit is still pending.
+- This batch contains 150 English example sentences with Bengali translations.
+
+---
+
 **Level 1 — Batch 047 (50 unique headwords)**
 
 1. Nomad
