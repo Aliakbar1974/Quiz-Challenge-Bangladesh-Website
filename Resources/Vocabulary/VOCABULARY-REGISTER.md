@@ -1100,3 +1100,58 @@ Batch 042 contains 16 G-words, 4 G-based phrasal verbs, 1 H-based phrasal verb, 
 50. Invaluable
 
 Batch 044 contains 50 I-words, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. The selection was checked against the published Batch 001–043 page titles for exact duplicates.
+
+
+## Level 1 — Batch 045 (50 items)
+
+1. Jaded
+2. Jargon
+3. Jaunt
+4. Jeer
+5. Jolt
+6. Jubilant
+7. Judicious
+8. Junction
+9. Justify
+10. Juvenile
+11. Keen
+12. Kindle
+13. Kinship
+14. Knack
+15. Kneel
+16. Knotty
+17. Knowledgeable
+18. Lapse
+19. Lateral
+20. Latent
+21. Lax
+22. Lease
+23. Legacy
+24. Legitimate
+25. Lethargic
+26. Liability
+27. Liberal
+28. Linger
+29. Literal
+30. Literate
+31. Livelihood
+32. Lofty
+33. Lucrative
+34. Lure
+35. Lurk
+36. Magnify
+37. Maintain
+38. Majestic
+39. Malfunction
+40. Mandatory
+41. Manifest
+42. Manipulate
+43. Manufacture
+44. Margin
+45. Maritime
+46. Marvel
+47. Meager
+48. Mediate
+49. Memoir
+
+Batch 045 contains 50 J–M vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate terms were checked against the documented register and the known legacy exclusions. The historical register remains incomplete for Batches 012–037, so this is not a claim of complete library-wide deduplication.
