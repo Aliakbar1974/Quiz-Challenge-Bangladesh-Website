@@ -1,3 +1,62 @@
+**Level 1 — Batch 047 (50 unique headwords)**
+
+1. Nomad
+2. Nominal
+3. Nominate
+4. Nomination
+5. Norm
+6. Normalize
+7. Notable
+8. Notably
+9. Notation
+10. Notify
+11. Notorious
+12. Nourish
+13. Nourishment
+14. Novel
+15. Novelty
+16. Novice
+17. Noxious
+18. Nuance
+19. Nuanced
+20. Nucleus
+21. Nurture
+22. Nutrient
+23. Nutrition
+24. Nutritional
+25. Numerical
+26. Numeracy
+27. Numeral
+28. Numerator
+29. Numerous
+30. Oaf
+31. Oath
+32. Obedient
+33. Obedience
+34. Obey
+35. Objective
+36. Objectivity
+37. Obligation
+38. Obligatory
+39. Oblige
+40. Observant
+41. Obsolete
+42. Obstacle
+43. Occasional
+44. Occupation
+45. Occur
+46. Outcome
+47. Outdated
+48. Outstanding
+49. Overcome
+50. Overview
+
+- Source: continuation of the N–O vocabulary sequence for the Level-01 library.
+- Duplicate control: checked against the currently indexed master register and Batch-046; entries found in the register or previous batch were excluded.
+- This batch contains 150 English example sentences with Bengali translations.
+
+---
+
 
 **Level 1 — Batch 043 (50 unique headwords)**
 
