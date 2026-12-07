@@ -1442,3 +1442,59 @@ Batch 049 contains 50 P vocabulary headwords, each with Bengali meaning, synonym
 50. Permutation
 
 Batch 050 contains 50 P vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate terms were checked against the documented register and known legacy exclusions. The historical register remains incomplete for Batches 012–037, so this is not a claim of complete library-wide deduplication.
+
+
+## Level 2 — Batch 051 (50 items)
+
+1. Absence
+2. Absent
+3. Absolute
+4. Absolutely
+5. Abstract
+6. Abstraction
+7. Absurd
+8. Absurdity
+9. Accelerate
+10. Acceleration
+11. Accessible
+12. Accessibility
+13. Accommodation
+14. Accomplishment
+15. Accordingly
+16. Accountable
+17. Accountability
+18. Acquaintance
+19. Acquisition
+20. Adaptation
+21. Additional
+22. Additionally
+23. Adolescence
+24. Adolescent
+25. Adoptive
+26. Advantageous
+27. Adventurous
+28. Advertisement
+29. Advertising
+30. Aerial
+31. Agenda
+32. Aggression
+33. Aggressive
+34. Agricultural
+35. Agriculture
+36. Alarm
+37. Alarming
+38. Alert
+39. Alliance
+40. Allied
+41. Alteration
+42. Amazement
+43. Amend
+44. Amendment
+45. Analogy
+46. Analytical
+47. Ancestor
+48. Ancestral
+49. Apparatus
+50. Apprehensive
+
+Batch 051 begins the Level-02 B1/B2 vocabulary sequence. Each headword includes Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate terms were checked against the documented Level-01 register and known legacy exclusions. Historical register coverage for Batches 012–037 remains incomplete, so this is not a claim of complete library-wide deduplication.
