@@ -1386,3 +1386,59 @@ Batch 046 contains 50 M–N vocabulary headwords, each with Bengali meaning, syn
 50. Perceptibly
 
 Batch 049 contains 50 P vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate terms were checked against the documented register and known legacy exclusions. The historical register remains incomplete for Batches 012–037, so this is not a claim of complete library-wide deduplication.
+
+
+## Level 1 — Batch 050 (50 items)
+
+1. Perceptive
+2. Perceptiveness
+3. Perception
+4. Perceptual
+5. Perceptually
+6. Perch
+7. Perchance
+8. Percolate
+9. Percolation
+10. Percussion
+11. Percussionist
+12. Percussive
+13. Perennial
+14. Perennially
+15. Perfection
+16. Perfectionism
+17. Perfectionist
+18. Perfidious
+19. Perfidiously
+20. Perfidy
+21. Perforate
+22. Perforation
+23. Perforated
+24. Perforator
+25. Perforce
+26. Perfunctory
+27. Perfunctorily
+28. Perimeter
+29. Periphery
+30. Peripheral
+31. Peripherally
+32. Periscope
+33. Perishable
+34. Perishability
+35. Perish
+36. Perjury
+37. Perjure
+38. Perjurer
+39. Perk
+40. Perky
+41. Permeable
+42. Permeability
+43. Permeate
+44. Permeation
+45. Permissible
+46. Permissibility
+47. Permissibly
+48. Permissive
+49. Permissiveness
+50. Permutation
+
+Batch 050 contains 50 P vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate terms were checked against the documented register and known legacy exclusions. The historical register remains incomplete for Batches 012–037, so this is not a claim of complete library-wide deduplication.
