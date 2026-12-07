@@ -1498,3 +1498,59 @@ Batch 050 contains 50 P vocabulary headwords, each with Bengali meaning, synonym
 50. Apprehensive
 
 Batch 051 begins the Level-02 B1/B2 vocabulary sequence. Each headword includes Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate terms were checked against the documented Level-01 register and known legacy exclusions. Historical register coverage for Batches 012–037 remains incomplete, so this is not a claim of complete library-wide deduplication.
+
+
+## Level 2 — Batch 052 (50 items)
+
+1. Banish
+2. Bargain
+3. Barrier
+4. Bias
+5. Bizarre
+6. Bleak
+7. Blend
+8. Boast
+9. Boost
+10. Boundary
+11. Breakthrough
+12. Brief
+13. Broaden
+14. Burden
+15. Bureaucratic
+16. Beneficial
+17. Benchmark
+18. Betray
+19. Capacity
+20. Capture
+21. Cautious
+22. Certainty
+23. Characteristic
+24. Coherent
+25. Coincide
+26. Collaborate
+27. Collapse
+28. Colleague
+29. Commence
+30. Commitment
+31. Commodity
+32. Communicate
+33. Comparable
+34. Compensate
+35. Competent
+36. Compile
+37. Complement
+38. Comply
+39. Component
+40. Comprehensive
+41. Comprise
+42. Compromise
+43. Concentration
+44. Conclude
+45. Concrete
+46. Consolidate
+47. Constitute
+48. Constitutional
+49. Constraint
+50. Contemporary
+
+Batch 052 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. The list was checked against the documented register; no exact headword collisions were found.
