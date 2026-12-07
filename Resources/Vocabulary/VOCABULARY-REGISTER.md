@@ -1330,3 +1330,59 @@ Batch 045 contains 50 J–M vocabulary headwords, each with Bengali meaning, syn
 50. Noble
 
 Batch 046 contains 50 M–N vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate terms were checked against the documented register and known legacy exclusions. The historical register remains incomplete for Batches 012–037, so this is not a claim of complete library-wide deduplication.
+
+
+## Level 1 — Batch 049 (50 items)
+
+1. Parasitic
+2. Parasitism
+3. Parasol
+4. Paratrooper
+5. Parboil
+6. Parenthesis
+7. Parenthetical
+8. Parental
+9. Parish
+10. Parishioner
+11. Parity
+12. Parochial
+13. Parody
+14. Parole
+15. Parry
+16. Parsimonious
+17. Parsley
+18. Parsnip
+19. Partake
+20. Partiality
+21. Partially
+22. Particularity
+23. Partisan
+24. Partition
+25. Partnership
+26. Passable
+27. Passionate
+28. Passive
+29. Passivity
+30. Pasteurise
+31. Pastime
+32. Pastoral
+33. Paternal
+34. Pathetic
+35. Pathogen
+36. Pathology
+37. Patience
+38. Patronage
+39. Pauper
+40. Pavement
+41. Pavilion
+42. Peculiarity
+43. Pedagogy
+44. Pedantic
+45. Pedestrian
+46. Peerless
+47. Penance
+48. Pensive
+49. Perceptible
+50. Perceptibly
+
+Batch 049 contains 50 P vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate terms were checked against the documented register and known legacy exclusions. The historical register remains incomplete for Batches 012–037, so this is not a claim of complete library-wide deduplication.
