@@ -1554,3 +1554,58 @@ Batch 051 begins the Level-02 B1/B2 vocabulary sequence. Each headword includes 
 50. Contemporary
 
 Batch 052 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. The list was checked against the documented register; no exact headword collisions were found.
+
+## Level 2 — Batch 053 (50 items)
+
+1. Deadline
+2. Debate
+3. Debatable
+4. Decade
+5. Decentralize
+6. Decentralization
+7. Decisive
+8. Decision-making
+9. Declare
+10. Decline
+11. Deduce
+12. Deduction
+13. Deficiency
+14. Deficient
+15. Deliberate
+16. Deliberately
+17. Deliberation
+18. Denote
+19. Denotation
+20. Denounce
+21. Depict
+22. Depiction
+23. Deploy
+24. Deployment
+25. Derive
+26. Derivative
+27. Designate
+28. Designation
+29. Desirable
+30. Desirability
+31. Desperate
+32. Desperately
+33. Despite
+34. Deter
+35. Deteriorate
+36. Deterioration
+37. Determined
+38. Determination
+39. Deviation
+40. Devise
+41. Devote
+42. Devotion
+43. Dilemma
+44. Dimension
+45. Diminish
+46. Disclose
+47. Disclosure
+48. Discrepancy
+49. Discrete
+50. Discretion
+
+Batch 053 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. The candidate list was checked against the documented register and the previous Level-02 batch; the historical register remains incomplete for some older Level-01 batches, so this is not a claim of complete library-wide deduplication.
