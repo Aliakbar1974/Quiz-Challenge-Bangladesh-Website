@@ -1937,3 +1937,58 @@ Batch 057 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, syn
 50. Incentive
 
 Batch 058 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate headwords were checked against the documented Vocabulary Register and previous Level-02 batches. The historical register remains incomplete for some older batches, so this is not a claim of complete library-wide deduplication.
+
+## Level 2 — Batch 059 (50 items)
+
+1. Jackpot
+2. Jade
+3. Jail
+4. Jam
+5. Janitor
+6. Jarring
+7. Jealous
+8. Jealousy
+9. Jeopardise
+10. Jerky
+11. Jest
+12. Jet lag
+13. Jet-lagged
+14. Jetty
+15. Jewel
+16. Jeweller
+17. Jewellery
+18. Jittery
+19. Jog
+20. Joint
+21. Jointly
+22. Joint venture
+23. Journal
+24. Journalism
+25. Journalist
+26. Journey
+27. Joyful
+28. Joyfully
+29. Joyous
+30. Judicial
+31. Judiciary
+32. Judgement
+33. Juncture
+34. Junior
+35. Junk
+36. Junk food
+37. Junk mail
+38. Junkyard
+39. Jurisdiction
+40. Jurisdictional
+41. Juror
+42. Jury
+43. Just
+44. Justice
+45. Justifiable
+46. Justifiably
+47. Justification
+48. Justified
+49. Justly
+50. Jute
+
+Batch 059 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate headwords were checked against the documented Vocabulary Register and previous Level-02 batches. The historical register remains incomplete for some older batches, so this is not a claim of complete library-wide deduplication.
