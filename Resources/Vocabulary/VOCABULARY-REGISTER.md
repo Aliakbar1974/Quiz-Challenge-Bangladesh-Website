@@ -1960,8 +1960,8 @@ Batch 058 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, syn
 18. Jittery
 19. Jog
 20. Joint
-21. Jointly
-22. Joint venture
+21. Joint venture
+22. Jointly
 23. Journal
 24. Journalism
 25. Journalist
@@ -1969,9 +1969,9 @@ Batch 058 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, syn
 27. Joyful
 28. Joyfully
 29. Joyous
-30. Judicial
-31. Judiciary
-32. Judgement
+30. Judgement
+31. Judicial
+32. Judiciary
 33. Juncture
 34. Junior
 35. Junk
