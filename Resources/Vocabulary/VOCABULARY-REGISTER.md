@@ -1770,3 +1770,58 @@ Batch 054 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, syn
 50. Founder
 
 Batch 055 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate headwords were checked against the documented Vocabulary Register and the previous Level-02 batches. The historical register remains incomplete for some older Level-01 batches, so this is not a claim of complete library-wide deduplication.
+
+## Level 2 — Batch 056 (50 items)
+
+1. Gain
+2. Gamut
+3. Garner
+4. Gauge
+5. Generalisation
+6. Generalise
+7. Generalist
+8. Generative
+9. Generator
+10. Generic
+11. Generically
+12. Genetics
+13. Genome
+14. Genre
+15. Genuine
+16. Genuinely
+17. Geographic
+18. Geographically
+19. Geologist
+20. Geology
+21. Geometric
+22. Geometry
+23. Getaway
+24. Gifted
+25. Gigantic
+26. Glacial
+27. Glacier
+28. Glare
+29. Glaring
+30. Gleam
+31. Glimpse
+32. Glitter
+33. Glorification
+34. Glorify
+35. Glory
+36. Gloss
+37. Glossary
+38. Glossy
+39. Goodwill
+40. Gorgeous
+41. Governing
+42. Governmental
+43. Governor
+44. Grade
+45. Gradient
+46. Grandeur
+47. Grassroots
+48. Gratification
+49. Gratify
+50. Gratifying
+
+Batch 056 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate headwords were checked against the documented Vocabulary Register. The historical register remains incomplete for some older batches, so this is not a claim of complete library-wide deduplication.
