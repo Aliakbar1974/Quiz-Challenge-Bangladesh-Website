@@ -1881,3 +1881,59 @@ Batch 056 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, syn
 50. Hygiene
 
 Batch 057 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate headwords were checked against the documented Vocabulary Register and previous Level-02 batches. The historical register remains incomplete for some older batches, so this is not a claim of complete library-wide deduplication.
+
+
+## Level 2 — Batch 058 (50 items)
+
+1. Ideal
+2. Ideally
+3. Identification
+4. Identify
+5. Identity
+6. Ideological
+7. Ideology
+8. Idiom
+9. Ignorance
+10. Ignorant
+11. Illustrate
+12. Illustration
+13. Illustrative
+14. Image
+15. Imagery
+16. Imaginative
+17. Imitate
+18. Imitation
+19. Immediate
+20. Immediately
+21. Immense
+22. Immensely
+23. Immerse
+24. Immersion
+25. Immigrant
+26. Immigration
+27. Imminent
+28. Immune
+29. Immunity
+30. Impact
+31. Impactful
+32. Impair
+33. Impairment
+34. Impartial
+35. Impartiality
+36. Impartially
+37. Implement
+38. Implementation
+39. Implication
+40. Implicit
+41. Implicitly
+42. Imply
+43. Impose
+44. Imposition
+45. Impressive
+46. Impressively
+47. Improvement
+48. Inadequacy
+49. Inadequate
+50. Incentive
+
+Batch 058 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate headwords were checked against the documented Vocabulary Register and previous Level-02 batches. The historical register remains incomplete for some older batches, so this is not a claim of complete library-wide deduplication.
