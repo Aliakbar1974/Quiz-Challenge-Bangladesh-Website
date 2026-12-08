@@ -1825,3 +1825,59 @@ Batch 055 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, syn
 50. Gratifying
 
 Batch 056 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate headwords were checked against the documented Vocabulary Register. The historical register remains incomplete for some older batches, so this is not a claim of complete library-wide deduplication.
+
+
+## Level 2 — Batch 057 (50 items)
+
+1. Habit
+2. Habitual
+3. Habitually
+4. Habitat
+5. Halt
+6. Handful
+7. Handicap
+8. Handle
+9. Handling
+10. Handy
+11. Hardship
+12. Harmonious
+13. Harmony
+14. Harness
+15. Harsh
+16. Harshly
+17. Harvest
+18. Hazard
+19. Hazardous
+20. Headquarters
+21. Headline
+22. Heritage
+23. Hierarchy
+24. Hierarchical
+25. Highlight
+26. Highly
+27. Hinder
+28. Hindrance
+29. Holistic
+30. Homeland
+31. Homeless
+32. Homelessness
+33. Honesty
+34. Honour
+35. Honourable
+36. Horizon
+37. Horizontal
+38. Hostile
+39. Hostility
+40. Household
+41. Household name
+42. Housing
+43. Humanitarian
+44. Humanity
+45. Humble
+46. Humility
+47. Humorous
+48. Hypothesis
+49. Hypothetical
+50. Hygiene
+
+Batch 057 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate headwords were checked against the documented Vocabulary Register and previous Level-02 batches. The historical register remains incomplete for some older batches, so this is not a claim of complete library-wide deduplication.
