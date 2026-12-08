@@ -1660,3 +1660,58 @@ Batch 052 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, syn
 50. Discretion
 
 Batch 053 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. The candidate list was checked against the documented register and the previous Level-02 batch; the historical register remains incomplete for some older Level-01 batches, so this is not a claim of complete library-wide deduplication.
+
+## Level 2 — Batch 054 (50 items)
+
+1. Earnest
+2. Earnestness
+3. Ease
+4. Easily
+5. Easygoing
+6. Economics
+7. Economist
+8. Ecosystem
+9. Edit
+10. Editor
+11. Editorial
+12. Educate
+13. Education
+14. Educational
+15. Educationally
+16. Effect
+17. Effectiveness
+18. Efficiently
+19. Elect
+20. Electoral
+21. Electorate
+22. Electricity
+23. Electrification
+24. Electrify
+25. Elegance
+26. Elegant
+27. Elegantly
+28. Elemental
+29. Elevator
+30. Eligibility
+31. Elimination
+32. Embodiment
+33. Embody
+34. Embrace
+35. Eminence
+36. Eminent
+37. Emotional
+38. Emotionally
+39. Empathetic
+40. Empirically
+41. Empower
+42. Empowerment
+43. Enact
+44. Enactment
+45. Enclose
+46. Enclosure
+47. Encompass
+48. Endorse
+49. Endorsement
+50. Endure
+
+Batch 054 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate headwords were checked against the documented Vocabulary Register and the previous Level-02 batches. The historical register remains incomplete for some older Level-01 batches, so this is not a claim of complete library-wide deduplication.
