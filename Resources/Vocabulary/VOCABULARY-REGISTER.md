@@ -1715,3 +1715,58 @@ Batch 053 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, syn
 50. Endure
 
 Batch 054 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate headwords were checked against the documented Vocabulary Register and the previous Level-02 batches. The historical register remains incomplete for some older Level-01 batches, so this is not a claim of complete library-wide deduplication.
+
+## Level 2 — Batch 055 (50 items)
+
+1. Facilitate
+2. Facilitation
+3. Factual
+4. Factually
+5. Failure
+6. Fairness
+7. Faithful
+8. Faithfully
+9. Faithfulness
+10. Familiarity
+11. Famously
+12. Fancy
+13. Farewell
+14. Fascination
+15. Fashion
+16. Fashionably
+17. Fatality
+18. Fatally
+19. Feasibility
+20. Feasible
+21. Featureless
+22. Federal
+23. Fee
+24. Fellowship
+25. Feminism
+26. Feminist
+27. Fertility
+28. Fertilizer
+29. Fetch
+30. Fictional
+31. Figurative
+32. Financially
+33. Financing
+34. Firmness
+35. Fiscal
+36. Flaw
+37. Flawed
+38. Flawless
+39. Flawlessly
+40. Fluctuate
+41. Fluctuation
+42. Fluid
+43. Fluidity
+44. Forecasting
+45. Foresee
+46. Foreseeable
+47. Formulate
+48. Formulation
+49. Foundation
+50. Founder
+
+Batch 055 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate headwords were checked against the documented Vocabulary Register and the previous Level-02 batches. The historical register remains incomplete for some older Level-01 batches, so this is not a claim of complete library-wide deduplication.
