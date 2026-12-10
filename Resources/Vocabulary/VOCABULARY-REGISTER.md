@@ -1992,3 +1992,58 @@ Batch 058 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, syn
 50. Jute
 
 Batch 059 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate headwords were checked against the documented Vocabulary Register and previous Level-02 batches. The historical register remains incomplete for some older batches, so this is not a claim of complete library-wide deduplication.
+
+## Level 2 — Batch 060 (50 items)
+
+1. Keen
+2. Keenly
+3. Keenness
+4. Keep
+5. Keeper
+6. Keeping
+7. Kernel
+8. Kerosene
+9. Kettle
+10. Key
+11. Keyboard
+12. Keynote
+13. Keyword
+14. Kick-off
+15. Kidnap
+16. Kidney
+17. Kin
+18. Kind
+19. Kind-hearted
+20. Kindle
+21. Kindly
+22. Kindness
+23. Kindred
+24. Kinship
+25. Kiosk
+26. Kit
+27. Kitchen
+28. Kitchenware
+29. Kite
+30. Kitten
+31. Knack
+32. Knead
+33. Knee
+34. Kneel
+35. Knelt
+36. Knife
+37. Knight
+38. Knit
+39. Knitting
+40. Knob
+41. Knock
+42. Knockdown
+43. Knockout
+44. Knot
+45. Knotty
+46. Know
+47. Know-how
+48. Knowledge
+49. Knowledgeable
+50. Known
+
+Batch 060 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate headwords were checked against the documented Vocabulary Register; the historical register remains incomplete for some older batches, so complete library-wide deduplication cannot be guaranteed.
