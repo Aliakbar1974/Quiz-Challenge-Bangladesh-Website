@@ -2102,3 +2102,58 @@ Batch 060 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, syn
 50. Lucrative
 
 Batch 061 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate headwords were checked against the documented Vocabulary Register; the historical register remains incomplete for some older batches, so complete library-wide deduplication cannot be guaranteed.
+
+## Level 2 — Batch 062 (50 items)
+
+1. Maintain
+2. Maintenance
+3. Majority
+4. Manipulate
+5. Manipulation
+6. Manual
+7. Manufacture
+8. Manufacturer
+9. Manufacturing
+10. Margin
+11. Marginal
+12. Marginally
+13. Marine
+14. Marketable
+15. Marketing
+16. Mature
+17. Maturity
+18. Maximum
+19. Meaningful
+20. Measurement
+21. Mechanical
+22. Mechanism
+23. Mediate
+24. Mediation
+25. Medical
+26. Medication
+27. Medieval
+28. Meditation
+29. Medium
+30. Membership
+31. Memorable
+32. Memorandum
+33. Mental
+34. Mention
+35. Merchant
+36. Merely
+37. Merit
+38. Methodology
+39. Metric
+40. Migration
+41. Mild
+42. Minimise
+43. Minimum
+44. Ministerial
+45. Minority
+46. Misleading
+47. Mission
+48. Missionary
+49. Mobility
+50. Moderate
+
+Batch 062 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate headwords were checked against the documented Vocabulary Register; the historical register remains incomplete for some older batches, so complete library-wide deduplication cannot be guaranteed.
