@@ -2047,3 +2047,58 @@ Batch 059 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, syn
 50. Known
 
 Batch 060 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate headwords were checked against the documented Vocabulary Register; the historical register remains incomplete for some older batches, so complete library-wide deduplication cannot be guaranteed.
+
+## Level 2 — Batch 061 (50 items)
+
+1. Label
+2. Labour
+3. Lack
+4. Landmark
+5. Landscape
+6. Lane
+7. Largely
+8. Lasting
+9. Launch
+10. Leadership
+11. Lease
+12. Legacy
+13. Legal
+14. Legally
+15. Legislation
+16. Legitimacy
+17. Legitimate
+18. Leisure
+19. Lengthy
+20. Lessen
+21. Liability
+22. Liberal
+23. Liberally
+24. Liberation
+25. Liberty
+26. Licence
+27. Lifelong
+28. Lifestyle
+29. Lifetime
+30. Likelihood
+31. Likewise
+32. Limitation
+33. Limited
+34. Linear
+35. Linguistic
+36. Literacy
+37. Literally
+38. Literature
+39. Lively
+40. Load
+41. Loan
+42. Locate
+43. Location
+44. Logical
+45. Logically
+46. Logistics
+47. Long-term
+48. Loyal
+49. Loyalty
+50. Lucrative
+
+Batch 061 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate headwords were checked against the documented Vocabulary Register; the historical register remains incomplete for some older batches, so complete library-wide deduplication cannot be guaranteed.
