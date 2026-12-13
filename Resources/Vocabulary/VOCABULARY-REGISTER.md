@@ -2600,3 +2600,444 @@ Batch 062 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, syn
 49. **Look into** — DUPLICATE of Batch-016
 50. **Log on** — DUPLICATE of Batch-016
 
+
+
+
+## Level 1 — Batch 020 (50 headwords; reconciled)
+
+1. **Incidental** — DUPLICATE of Batch-005
+2. Incipient
+3. **Incisive** — DUPLICATE of Batch-005
+4. Incite
+5. Inclemency
+6. Incoherent
+7. Incompatible
+8. Incongruous
+9. Inconsequential
+10. Incontrovertible
+11. Incorporate
+12. Incorporeal
+13. Incorrigible
+14. Increment
+15. Incriminate
+16. Inculcate
+17. Incumbent
+18. Incur
+19. Incursion
+20. Indefatigable
+21. Indelible
+22. Indemnify
+23. Indent
+24. Indenture
+25. Indicate
+26. Indifferent
+27. Indigenous
+28. Indigent
+29. Indignant
+30. Indispensable
+31. Indolent
+32. Indomitable
+33. Indubitable
+34. **Induce** — DUPLICATE of Batch-005
+35. Indulge
+36. Ineffable
+37. Ineffectual
+38. Ineluctable
+39. Inept
+40. **Inert** — DUPLICATE of Batch-005
+41. Inestimable
+42. Make do with
+43. Make up for
+44. Mark down
+45. Meet up
+46. Miss out on
+47. Mix up
+48. Move on
+49. Mull over
+50. Muster up
+
+
+
+## Level 1 — Batch 021 (50 headwords; reconciled)
+
+1. Inevitable
+2. Inexorable
+3. Inexpedient
+4. Infallible
+5. Infamous
+6. Inference
+7. Infernal
+8. Infinitesimal
+9. Infirm
+10. Inflammatory
+11. Influx
+12. Infringe
+13. Ingenuous
+14. Ingratiate
+15. Inherent
+16. Inhibitions
+17. Inimical
+18. Inimitable
+19. Iniquitous
+20. Inordinate
+21. Inquire
+22. **Inquisitive** — DUPLICATE of Batch-005
+23. Inroads
+24. Insane
+25. Inscribe
+26. Inscrutable
+27. Inseam
+28. Insidious
+29. Insight
+30. Insinuate
+31. Insipid
+32. Insistent
+33. Insomnia
+34. Insolent
+35. Insouciant
+36. Instigate
+37. Insular
+38. Insurgent
+39. Intangible
+40. Integral
+41. Integrity
+42. Narrow down
+43. Nod off
+44. Nose around
+45. Note down
+46. Nail down
+47. Nip in
+48. Nip out
+49. Nudge along
+50. Name after
+
+
+
+## Level 1 — Batch 022 (50 headwords; reconciled)
+
+1. Intelligible
+2. Intercede
+3. Interim
+4. Interloper
+5. Interminable
+6. Intermittent
+7. Interpolate
+8. Intervene
+9. Intimate
+10. Intimidate
+11. Intractable
+12. Intransigent
+13. **Intrepid** — DUPLICATE of Batch-005
+14. **Intricate** — DUPLICATE of Batch-005
+15. Intrinsic
+16. Introspective
+17. Intuition
+18. Inundate
+19. Inure
+20. Invalidate
+21. Invective
+22. Inveigh
+23. Inveigle
+24. Inverse
+25. Inveterate
+26. Invidious
+27. Invincible
+28. Inviolate
+29. Invoke
+30. Irascible
+31. Irate
+32. Iridescent
+33. Iris
+34. Irk
+35. Ironic
+36. Irreconcilable
+37. Irredeemable
+38. Irrefragable
+39. Irrefutable
+40. Irrelevant
+41. Irrepressible
+42. Object to
+43. Open up
+44. Opt for
+45. Opt out
+46. Overflow with
+47. Owe to
+48. Own up
+49. Order about
+50. Opt in
+
+
+
+## Level 1 — Batch 023 (50 headwords; reconciled)
+
+1. Irresolute
+2. Irreverent
+3. Itinerant
+4. **Jaded** — DUPLICATE of Batch-045
+5. **Jargon** — DUPLICATE of Batch-045
+6. Jaundiced
+7. Jaunty
+8. Jeopardize
+9. Jettison
+10. Jingoism
+11. Jocular
+12. **Jubilant** — DUPLICATE of Batch-045
+13. **Judicious** — DUPLICATE of Batch-045
+14. **Junction** — DUPLICATE of Batch-045
+15. Junket
+16. Juxtapose
+17. Kaleidoscopic
+18. **Keen** — DUPLICATE of Batch-045
+19. **Kernel** — DUPLICATE of Batch-060
+20. Kudos
+21. **Knit** — DUPLICATE of Batch-060
+22. Kowtow
+23. Kleptomania
+24. Labyrinth
+25. Lacerate
+26. Lachrymose
+27. Lackadaisical
+28. Laconic
+29. **Lament** — DUPLICATE of Batch-005
+30. Lampoon
+31. Languid
+32. Languish
+33. Larceny
+34. Largesse
+35. Lascivious
+36. **Latent** — DUPLICATE of Batch-045
+37. **Laud** — DUPLICATE of Batch-005
+38. Lavish
+39. **Lax** — DUPLICATE of Batch-045
+40. **Legitimate** — DUPLICATE of Batch-045
+41. Leeway
+42. **Jack up** — DUPLICATE of Batch-015
+43. **Jot down** — DUPLICATE of Batch-015
+44. **Jump at** — DUPLICATE of Batch-015
+45. **Jump in** — DUPLICATE of Batch-015
+46. Jump to (conclusions)
+47. **Keep at** — DUPLICATE of Batch-015
+48. **Keep away** — DUPLICATE of Batch-015
+49. **Keep back** — DUPLICATE of Batch-015
+50. **Keep down** — DUPLICATE of Batch-016
+
+
+
+## Level 1 — Batch 024 (50 headwords; reconciled)
+
+1. **Lethargic** — DUPLICATE of Batch-045
+2. Levity
+3. Libel
+4. Licentious
+5. **Limpid** — DUPLICATE of Batch-005
+6. Lithe
+7. Livid
+8. Longevity
+9. Loquacious
+10. Lucid
+11. Lucre
+12. **Lucrative** — DUPLICATE of Batch-045
+13. Lugubrious
+14. **Luminous** — DUPLICATE of Batch-005
+15. Lurid
+16. Luxuriant
+17. Magnanimous
+18. Malady
+19. Malaise
+20. Malevolent
+21. Malfeasance
+22. Malleable
+23. Maverick
+24. Mawkish
+25. Meander
+26. Mellifluous
+27. Mendacious
+28. Mercurial
+29. Meritorious
+30. **Metamorphosis** — DUPLICATE of Batch-046
+31. **Meticulous** — DUPLICATE of Batch-005
+32. Microcosm
+33. Mitigating
+34. Modicum
+35. Mollify
+36. Monolithic
+37. Moratorium
+38. **Morbid** — DUPLICATE of Batch-046
+39. Morose
+40. Multifarious
+41. **Mundane** — DUPLICATE of Batch-046
+42. Lash out
+43. Lay down
+44. Lay off
+45. Lean on
+46. Leap at
+47. Leave out
+48. Let off
+49. Let on
+50. Level at
+
+
+
+## Level 1 — Batch 025 (50 headwords; reconciled)
+
+1. Munificent
+2. Mutable
+3. Myopic
+4. **Myriad** — DUPLICATE of Batch-046
+5. **Nadir** — DUPLICATE of Batch-005
+6. Naïve
+7. Narcissism
+8. Nascent
+9. Nebulous
+10. Nefarious
+11. **Negate** — DUPLICATE of Batch-046
+12. Neophyte
+13. Nepotism
+14. Nettle
+15. Nexus
+16. Nocturnal
+17. Nomadic
+18. **Nominal** — DUPLICATE of Batch-047
+19. Nondescript
+20. Nostalgia
+21. **Notorious** — DUPLICATE of Batch-047
+22. **Novel** — DUPLICATE of Batch-047
+23. **Novice** — DUPLICATE of Batch-047
+24. **Noxious** — DUPLICATE of Batch-047
+25. **Nuance** — DUPLICATE of Batch-047
+26. Nugatory
+27. **Nurture** — DUPLICATE of Batch-047
+28. Obdurate
+29. **Obedient** — DUPLICATE of Batch-047
+30. Obfuscate
+31. Obituary
+32. Oblivious
+33. Obloquy
+34. Obnoxious
+35. **Obscure** — DUPLICATE of Batch-005
+36. **Obsequious** — DUPLICATE of Batch-001
+37. Obsession
+38. **Obsolete** — DUPLICATE of Batch-047
+39. **Obstinate** — DUPLICATE of Batch-006
+40. Obstreperous
+41. Obtrude
+42. **Make after** — DUPLICATE of Batch-016
+43. **Make away with** — DUPLICATE of Batch-016
+44. **Make for** — DUPLICATE of Batch-016
+45. **Make off** — DUPLICATE of Batch-016
+46. Make over
+47. Make up
+48. Meet with
+49. Muddle through
+50. Mug up
+
+
+
+## Level 1 — Batch 026 (50 headwords; reconciled)
+
+1. Obtuse
+2. Obviate
+3. Occult
+4. Odious
+5. Odium
+6. Officious
+7. Oligarchy
+8. **Ominous** — DUPLICATE of Batch-006
+9. Omnipotent
+10. Omnipresent
+11. Omniscient
+12. Onerous
+13. Opaque
+14. Opiate
+15. Opprobrium
+16. Optimum
+17. Opulent
+18. Orator
+19. Ornate
+20. Oscillate
+21. Ostensible
+22. Ostentatious
+23. Ostracize
+24. Overt
+25. **Overwhelm** — DUPLICATE of Batch-048
+26. Oxymoron
+27. **Pacify** — DUPLICATE of Batch-048
+28. Paean
+29. **Palatable** — DUPLICATE of Batch-006
+30. Paleontology
+31. Palliate
+32. Pallid
+33. **Palpable** — DUPLICATE of Batch-048
+34. Panacea
+35. Panache
+36. Pandemonium
+37. Panegyric
+38. Paradigm
+39. **Paradox** — DUPLICATE of Batch-048
+40. Paragon
+41. Paramount
+42. Polish off
+43. Ponder over
+44. Pounce on
+45. Press ahead
+46. Print out
+47. Pull apart
+48. Pull down
+49. Pull off
+50. Pull through
+
+
+
+## Level 1 — Batch 027 (50 headwords; reconciled)
+
+1. Paranoia
+2. Pariah
+3. **Parity** — DUPLICATE of Batch-049
+4. **Parochial** — DUPLICATE of Batch-049
+5. **Parody** — DUPLICATE of Batch-049
+6. **Parsimonious** — DUPLICATE of Batch-049
+7. Partial
+8. **Partisan** — DUPLICATE of Batch-049
+9. Patent
+10. Pathogenic
+11. Paucity
+12. Peccadillo
+13. Pedagogic
+14. **Pedantic** — DUPLICATE of Batch-049
+15. **Pedestrian** — DUPLICATE of Batch-049
+16. Pejorative
+17. Pellucid
+18. Penchant
+19. Penitent
+20. Penurious
+21. Perambulate
+22. Perceive
+23. Percipient
+24. Perdition
+25. Peremptory
+26. **Perennial** — DUPLICATE of Batch-050
+27. **Perfidy** — DUPLICATE of Batch-050
+28. **Perfunctory** — DUPLICATE of Batch-050
+29. **Perimeter** — DUPLICATE of Batch-050
+30. Peripatetic
+31. **Periphery** — DUPLICATE of Batch-050
+32. **Perjure** — DUPLICATE of Batch-050
+33. **Permeate** — DUPLICATE of Batch-050
+34. Pernicious
+35. Perpetrate
+36. Perpetual
+37. Perplex
+38. Perquisite
+39. Perspicacious
+40. Pertinacious
+41. Pertinent
+42. Pull together
+43. Pull up
+44. Push ahead
+45. Put across
+46. Put aside
+47. Put away
+48. Put back
+49. Put down
+50. Put forward
+
