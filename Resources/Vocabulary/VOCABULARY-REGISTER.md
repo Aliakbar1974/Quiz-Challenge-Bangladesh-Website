@@ -3041,3 +3041,444 @@ Batch 062 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, syn
 49. Put down
 50. Put forward
 
+
+
+
+## Level 1 — Batch 028 (50 headwords; reconciled)
+
+1. Perturb
+2. Peruse
+3. Pervasive
+4. Philanthropy
+5. Pious
+6. Piquant
+7. Pithy
+8. Platitude
+9. Plethora
+10. Pliable
+11. Poignant
+12. Polemic
+13. Pragmatic
+14. Precarious
+15. Precocious
+16. Precursor
+17. Predecessor
+18. Predilection
+19. Predominant
+20. Preponderance
+21. Prescient
+22. Presumptuous
+23. Pretentious
+24. Prevaricate
+25. Pristine
+26. Probity
+27. Proclivity
+28. Prodigal
+29. Prodigious
+30. Profligate
+31. Prognosis
+32. Prohibitive
+33. Proliferation
+34. Propensity
+35. Proponent
+36. Propriety
+37. Prosaic
+38. Proscribe
+39. Proselytize
+40. Protracted
+41. Providential
+42. Put in
+43. Put off
+44. Put on
+45. Put out
+46. Put through
+47. Put up
+48. Put up with
+49. Quiet down
+50. Quit out
+
+
+
+## Level 1 — Batch 029 (50 headwords; reconciled)
+
+1. Provincial
+2. Puerile
+3. Pugnacious
+4. Punctilious
+5. Pungent
+6. Purgatory
+7. Pusillanimous
+8. Quagmire
+9. Quaint
+10. Qualms
+11. Quandary
+12. Quixotic
+13. Quotidian
+14. Ramification
+15. Rancorous
+16. Rapacious
+17. Rapprochement
+18. Rarefied
+19. Recalcitrant
+20. Recant
+21. Recapitulate
+22. Reciprocal
+23. **Recluse** — DUPLICATE of Batch-006
+24. Recondite
+25. Redoubtable
+26. Redundant
+27. Refractory
+28. Refute
+29. Relegate
+30. Remonstrate
+31. Replete
+32. Reprehensible
+33. Repudiate
+34. Rescind
+35. Reticent
+36. Reverence
+37. Rhetoric
+38. Ribald
+39. Rigorous
+40. Robust
+41. Rudimentary
+42. Rack up
+43. Rain down
+44. Rally round
+45. Rat on
+46. Rattle off
+47. Read up on
+48. Reckon with
+49. Reel off
+50. Reel under
+
+
+
+## Level 1 — Batch 030 (50 headwords; reconciled)
+
+1. Ruminative
+2. Salient
+3. Salutary
+4. Sanction
+5. Sanguine
+6. Sarcasm
+7. Sardonic
+8. Satiate
+9. Scintillating
+10. Scrupulous
+11. Sedentary
+12. Seditious
+13. Servile
+14. Solicitous
+15. Solitude
+16. Sophistry
+17. Sophomoric
+18. Soporific
+19. Specious
+20. Spurious
+21. Stagnant
+22. Steadfast
+23. Stolid
+24. Strident
+25. Stupefy
+26. Subjugate
+27. Subliminal
+28. Subversive
+29. Succinct
+30. Sycophant
+31. Synergistic
+32. Tacit
+33. Tangential
+34. Tantamount
+35. Temerity
+36. Tenuous
+37. Timorous
+38. Tirade
+39. Torpid
+40. Torpor
+41. Tortuous
+42. Rein in
+43. Relate to
+44. Rend apart
+45. Ring in
+46. Rip off
+47. Rise above
+48. Roll in
+49. Roll out
+50. Root for
+
+
+
+## Level 1 — Batch 031 (50 headwords; reconciled)
+
+1. Totemic
+2. Toxic
+3. Tractable
+4. Traduce
+5. **Tranquil** — DUPLICATE of Batch-007
+6. Transcendent
+7. Transgress
+8. Transient
+9. Transition
+10. Translucent
+11. Travail
+12. Travesty
+13. Trenchant
+14. Trepidation
+15. Tribulation
+16. Tribute
+17. Trite
+18. Truculent
+19. Truncate
+20. Tumultuous
+21. Turgid
+22. Tutelary
+23. Tyranny
+24. Ubiquitous
+25. Ulterior
+26. Ultimate
+27. Ultimatum
+28. Unabashed
+29. Uncanny
+30. Unctuous
+31. Undermine
+32. Undulate
+33. Unfathomable
+34. Unflinching
+35. Unprecedented
+36. Unwieldy
+37. Urbane
+38. Usurp
+39. Utilitarian
+40. Utopian
+41. Vacillate
+42. Tackle with
+43. Tail off
+44. Take aback
+45. Take after
+46. Take apart
+47. Take away
+48. Take down
+49. Take in
+50. Take off
+
+
+
+## Level 1 — Batch 032 (50 headwords; reconciled)
+
+1. Vacuous
+2. Vagary
+3. Vain
+4. Valiant
+5. Valid
+6. Valor
+7. Vanguard
+8. Vanquish
+9. Vapid
+10. Variegated
+11. Vehement
+12. Venerable
+13. Venial
+14. Veracious
+15. Verbose
+16. Verdant
+17. Verisimilitude
+18. Vernacular
+19. Vertigo
+20. Verve
+21. Vestige
+22. Vex
+23. **Vicarious** — DUPLICATE of Batch-007
+24. Vicissitude
+25. Vigilant
+26. Vignette
+27. Vile
+28. Vindicate
+29. Vindictive
+30. Virulent
+31. Viscous
+32. Visionary
+33. Vitiate
+34. Vituperate
+35. Vivacious
+36. Vivid
+37. Vocal
+38. Volatile
+39. Volition
+40. Voracious
+41. Vortex
+42. Take on
+43. Take out
+44. Take over
+45. Take to
+46. Talk into
+47. Talk out of
+48. Tell apart
+49. Think over
+50. Think through
+
+
+
+## Level 1 — Batch 033 (50 headwords; reconciled)
+
+1. Vouch
+2. Vulnerable
+3. Waffle
+4. Waft
+5. Wane
+6. Wan
+7. Wanton
+8. Wary
+9. Wax
+10. Welter
+11. Whimsical
+12. Whet
+13. Wily
+14. Wistful
+15. Winsome
+16. **Wither** — DUPLICATE of Batch-001
+17. Wizardry
+18. Woeful
+19. Wont
+20. **Wrath** — DUPLICATE of Batch-001
+21. Wrench
+22. Wretched
+23. Wry
+24. Xenophobe
+25. Xeric
+26. Xylography
+27. Yarn
+28. Yen
+29. Yeoman
+30. Yoke
+31. Yore
+32. Zany
+33. Zeal
+34. Zealot
+35. Zenith
+36. Zephyr
+37. Zest
+38. Zinc
+39. Zippy
+40. Zone
+41. Azygous
+42. Throw away/out
+43. Throw up
+44. Tick off
+45. Tie down
+46. Tie in
+47. Tie up
+48. Tide over
+49. Tighten up
+50. Tiptoe around
+
+
+
+## Level 1 — Batch 034 (50 headwords; reconciled)
+
+1. **Ubiquitous** — DUPLICATE of Batch-031
+2. **Ulterior** — DUPLICATE of Batch-031
+3. **Ultimate** — DUPLICATE of Batch-031
+4. **Ultimatum** — DUPLICATE of Batch-031
+5. **Unabashed** — DUPLICATE of Batch-031
+6. **Uncanny** — DUPLICATE of Batch-031
+7. **Unctuous** — DUPLICATE of Batch-031
+8. **Undermine** — DUPLICATE of Batch-031
+9. **Undulate** — DUPLICATE of Batch-031
+10. **Unfathomable** — DUPLICATE of Batch-031
+11. **Unflinching** — DUPLICATE of Batch-031
+12. **Unprecedented** — DUPLICATE of Batch-031
+13. **Unwieldy** — DUPLICATE of Batch-031
+14. **Urbane** — DUPLICATE of Batch-031
+15. **Usurp** — DUPLICATE of Batch-031
+16. **Utilitarian** — DUPLICATE of Batch-031
+17. **Utopian** — DUPLICATE of Batch-031
+18. Tire out
+19. Toil away
+20. Total up
+21. Tongue-lash
+22. Toss about/around
+23. Toss off
+24. Track down
+25. Trade in
+26. Trade off
+27. Traffic in
+28. Tread on
+29. Trick out
+30. Trifle with
+31. Trim down
+32. Triumph over
+33. Trot out
+34. Truck with
+35. Tuck away
+36. Tuck in
+37. Tune in
+38. Turn around
+39. Turn away
+40. Turn down
+41. Turn in
+42. Turn into
+43. Turn off
+44. Turn on
+45. Turn out
+46. Turn over
+47. Turn to
+48. Turn up
+49. Tweak up
+50. Twin with
+
+
+
+## Level 1 — Batch 035 (50 headwords; reconciled)
+
+1. Unburden oneself
+2. Urge on
+3. Use up
+4. Utter
+5. Vamp up
+6. Venture out
+7. Vote down
+8. Vote in
+9. Wade through
+10. Wait on
+11. Wake up
+12. Walk away with
+13. Walk out
+14. Wallow in
+15. **Wane** — DUPLICATE of Batch-033
+16. Ward off
+17. Warm to
+18. Wash out
+19. Waste away
+20. Watch out
+21. Water down
+22. Waylay
+23. Weed out
+24. Weigh down
+25. Weigh in
+26. Weld together
+27. Wharf down
+28. Whet someone's appetite
+29. Whip up
+30. White out
+31. Wiggle out
+32. Win over
+33. Wind down
+34. Wind up
+35. Wipe out
+36. Wire in
+37. Wise up
+38. Withdraw from
+39. Wither away
+40. Work on
+41. Work out
+42. Work through
+43. Wrap up
+44. Wrest from
+45. Wring out
+46. Write off
+47. Write up
+48. X-ray
+49. Yank out
+50. Yarn about
+
