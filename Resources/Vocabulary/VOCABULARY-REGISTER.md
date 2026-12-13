@@ -1,3 +1,58 @@
+## Level 2 — Batch 067 (50 items)
+
+1. Radiant
+2. Radically
+3. Radiation
+4. Radius
+5. Railway
+6. Rainfall
+7. Raise
+8. Random
+9. Range
+10. Rank
+11. Rapid
+12. Rapidly
+13. Rare
+14. Rarely
+15. Rarity
+16. Rate
+17. Ratio
+18. Rational
+19. Rationality
+20. Rationally
+21. Reach
+22. React
+23. Reaction
+24. Realistic
+25. Realistically
+26. Reality
+27. Realize
+28. Reasonable
+29. Reasonably
+30. Reassure
+31. Rebuild
+32. Recall
+33. Receive
+34. Recently
+35. Reception
+36. Recession
+37. Recipe
+38. Recognition
+39. Recognize
+40. Recommend
+41. Recommendation
+42. Record
+43. Recover
+44. Recovery
+45. Recruit
+46. Recruitment
+47. Recycle
+48. Recycling
+49. Reduce
+50. Reduction
+
+Batch 067 contains 50 R vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Entries were checked against the headwords currently documented in the Vocabulary Register; no exact headword collisions were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
 **Level 1 — Batch 048 (50 items)**
 
 1. Overboard
