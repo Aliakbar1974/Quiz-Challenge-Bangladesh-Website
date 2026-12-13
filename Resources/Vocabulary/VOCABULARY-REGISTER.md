@@ -176,6 +176,63 @@
 
 # Vocabulary Library — Master Duplicate Register
 
+## Level 2 — Batch 066 (50 items)
+
+1. Quality
+2. Qualify
+3. Qualification
+4. Qualified
+5. Qualifier
+6. Qualitative
+7. Quantitative
+8. Quantify
+9. Quantifiable
+10. Quantity
+11. Quarter
+12. Quarterly
+13. Quarantine
+14. Quarry
+15. Quartet
+16. Quash
+17. Quaver
+18. Quench
+19. Quest
+20. Question
+21. Questionable
+22. Questionably
+23. Questionnaire
+24. Questioner
+25. Questioning
+26. Queue
+27. Queueing
+28. Quick
+29. Quicken
+30. Quickly
+31. Quick-witted
+32. Quiescence
+33. Quiescent
+34. Quibble
+35. Quirk
+36. Quirky
+37. Quirkiness
+38. Quizzical
+39. Quizzically
+40. Quiz
+41. Quizmaster
+42. Quotable
+43. Quotation
+44. Quote
+45. Quotient
+46. Quorum
+47. Quota
+48. Quay
+49. Quintessential
+50. Quintessentially
+
+Batch 066 contains 50 Q vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Entries were checked against the headwords currently documented in the Vocabulary Register; no exact headword collisions were found. Some older batches remain incompletely registered, so this cannot guarantee the absence of duplicates in unregistered legacy pages.
+
+
+
 ## Level 2 — Batch 065 (50 items)
 
 1. Pace
