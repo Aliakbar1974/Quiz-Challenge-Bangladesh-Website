@@ -2157,3 +2157,446 @@ Batch 061 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, syn
 50. Moderate
 
 Batch 062 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate headwords were checked against the documented Vocabulary Register; the historical register remains incomplete for some older batches, so complete library-wide deduplication cannot be guaranteed.
+
+
+# Historical reconciliation: Level-01 Batches 012–037
+
+
+## Level 1 — Batch 012 (50 headwords; reconciled)
+
+1. Facetious
+2. **Facile** — DUPLICATE of Batch-005
+3. **Facilitate** — DUPLICATE of Batch-055
+4. Faction
+5. Fallacious
+6. Fallible
+7. Falter
+8. Fanatic
+9. Farcical
+10. Fascinating
+11. Fathom
+12. Fatuous
+13. Fauna
+14. Fawning
+15. **Feasible** — DUPLICATE of Batch-055
+16. Feat
+17. Feisty
+18. Felicitous
+19. Felicity
+20. Fell
+21. Felony
+22. **Feminism** — DUPLICATE of Batch-055
+23. Feral
+24. Fermata
+25. Ferment
+26. Ferocious
+27. Fervent
+28. Fervor
+29. Fester
+30. Festoon
+31. Fetter
+32. Face down
+33. Factor in
+34. Fade away
+35. Fend for
+36. Fill out
+37. Find out about
+38. Fish for
+39. Fit in
+40. Flesh out
+41. Fold up
+42. Follow through
+43. Free up
+44. Gain on
+45. Gear up
+46. Get across
+47. Get ahead
+48. Get along
+49. Get at
+50. Get away
+
+
+
+## Level 1 — Batch 013 (50 headwords; reconciled)
+
+1. Feudal
+2. Fiasco
+3. Fickle
+4. Fictitious
+5. Fidelity
+6. Filibuster
+7. Finesse
+8. Finite
+9. Fissure
+10. Flabbergast
+11. Flag
+12. Flagrant
+13. Flamboyant
+14. Flaunt
+15. Fleece
+16. Flinch
+17. Flippant
+18. Flora
+19. Florid
+20. Flounder
+21. Flout
+22. **Fluctuate** — DUPLICATE of Batch-055
+23. Fluke
+24. Fluster
+25. Focal
+26. Fodder
+27. Foible
+28. Foil
+29. Foment
+30. Foolhardy
+31. Foray
+32. Get by
+33. Get down to
+34. Get even
+35. Get off
+36. Get on with
+37. Get over
+38. Get rid of
+39. Get through
+40. Give in
+41. Give off
+42. Give out
+43. Give up
+44. Go about
+45. Go ahead
+46. Go back on
+47. Go by
+48. Go down with
+49. Go in for
+50. Go off
+
+
+
+## Level 1 — Batch 014 (50 headwords; reconciled)
+
+1. Forbear
+2. Forebode
+3. Foreground
+4. Forensic
+5. Forestall
+6. Forfeit
+7. Forge
+8. Formidable
+9. Forsake
+10. Forswear
+11. Forte
+12. Fortuitous
+13. Foster
+14. Franchise
+15. Frantic
+16. Fraudulent
+17. Fraught
+18. Fray
+19. Frenetic
+20. Frivolous
+21. Frugal
+22. Frustrate
+23. **Furtive** — DUPLICATE of Batch-005
+24. Fusillade
+25. **Futile** — DUPLICATE of Batch-004
+26. Gainsay
+27. Galvanize
+28. Gambit
+29. **Gamut** — DUPLICATE of Batch-056
+30. **Garner** — DUPLICATE of Batch-056
+31. Garnish
+32. Go over
+33. Go through
+34. Grow on
+35. Grow out of
+36. Gun for
+37. Hammer out
+38. Hand down
+39. Hand in
+40. Hand over
+41. Hang around
+42. Hang on
+43. Hang out
+44. Harp on
+45. Head for
+46. Hear from
+47. Hit it off
+48. Hit on/upon
+49. Hold back
+50. Hold down
+
+
+
+## Level 1 — Batch 015 (50 headwords; reconciled)
+
+1. **Garrulous** — DUPLICATE of Batch-005
+2. Gastronomy
+3. Gauche
+4. Gaunt
+5. Gawky
+6. Genealogy
+7. **Generic** — DUPLICATE of Batch-056
+8. Genial
+9. Genocide
+10. **Genre** — DUPLICATE of Batch-056
+11. Genteel
+12. Gentility
+13. Gesticulate
+14. Ghastly
+15. Gibe
+16. Giddy
+17. **Gist** — DUPLICATE of Batch-004
+18. **Glacial** — DUPLICATE of Batch-056
+19. **Glamorous** — DUPLICATE of Batch-004
+20. **Glaring** — DUPLICATE of Batch-056
+21. **Glib** — DUPLICATE of Batch-005
+22. Gloat
+23. Glutton
+24. Gnarled
+25. Gnome
+26. Goad
+27. Gorge
+28. Gossamer
+29. Gouge
+30. Gourmand
+31. Gourmet
+32. Hold on
+33. Hold out
+34. Hold over
+35. Hold up
+36. Hunker down
+37. Hurry along
+38. Iron out
+39. Isolate from
+40. Issue forth
+41. Jack up
+42. Jail in
+43. Jive along
+44. Jot down
+45. Jump at
+46. Jump in
+47. Jump to (conclusions)
+48. Keep at
+49. Keep away
+50. Keep back
+
+
+
+## Level 1 — Batch 016 (50 headwords; reconciled)
+
+1. **Grandeur** — DUPLICATE of Batch-056
+2. Grandiloquent
+3. Grandiose
+4. **Gratify** — DUPLICATE of Batch-056
+5. Gratuitous
+6. Gravity
+7. Gregarious
+8. **Grievance** — DUPLICATE of Batch-004
+9. Grimace
+10. Gripe
+11. Grotesque
+12. Grovelling
+13. Guile
+14. Guileless
+15. Gullible
+16. Gust
+17. Guttural
+18. Guzzle
+19. Gyrate
+20. Haggard
+21. Hackle
+22. Halcyon
+23. Hallow
+24. Hallowed
+25. Hallmark
+26. **Halt** — DUPLICATE of Batch-057
+27. Hamper
+28. Hapless
+29. Harangue
+30. Harass
+31. Harbinger
+32. Keep down
+33. Keep from
+34. Keep in with
+35. Keep off
+36. Keep on
+37. Keep out
+38. Keep up
+39. Kick off
+40. Knuckle down
+41. Lay out
+42. Let down
+43. Look after
+44. Look into
+45. Log on
+46. Make after
+47. Make away with
+48. Make for
+49. Make off
+50. Make out
+
+
+
+## Level 1 — Batch 017 (50 headwords; reconciled)
+
+1. Harbor
+2. Hardy
+3. Harrowing
+4. Haughty
+5. Haunt
+6. Havelock
+7. **Hazardous** — DUPLICATE of Batch-057
+8. **Hazy** — DUPLICATE of Batch-004
+9. Hedonism
+10. Hegemony
+11. Heinous
+12. Heresy
+13. Hermetic
+14. Heterogeneous
+15. Heyday
+16. Hiatus
+17. Hibernate
+18. **Hierarchy** — DUPLICATE of Batch-057
+19. Hilarity
+20. **Hinder** — DUPLICATE of Batch-057
+21. Hirsute
+22. Histrionic
+23. Hoard
+24. Hoary
+25. Homage
+26. Homogeneous
+27. Hoodwink
+28. Horde
+29. Horrific
+30. Horticulture
+31. Hostage
+32. **Hammer out** — DUPLICATE of Batch-014
+33. **Hand down** — DUPLICATE of Batch-014
+34. **Hand in** — DUPLICATE of Batch-014
+35. **Hand over** — DUPLICATE of Batch-014
+36. **Hang around** — DUPLICATE of Batch-014
+37. **Hang on** — DUPLICATE of Batch-014
+38. **Hang out** — DUPLICATE of Batch-014
+39. **Harp on** — DUPLICATE of Batch-014
+40. **Head for** — DUPLICATE of Batch-014
+41. **Hear from** — DUPLICATE of Batch-014
+42. **Hit it off** — DUPLICATE of Batch-014
+43. **Hit on/upon** — DUPLICATE of Batch-014
+44. **Hold back** — DUPLICATE of Batch-014
+45. **Hold down** — DUPLICATE of Batch-014
+46. **Hold on** — DUPLICATE of Batch-015
+47. **Hold out** — DUPLICATE of Batch-015
+48. **Hold over** — DUPLICATE of Batch-015
+49. **Hold up** — DUPLICATE of Batch-015
+50. **Hunker down** — DUPLICATE of Batch-015
+
+
+
+## Level 1 — Batch 018 (50 headwords; reconciled)
+
+1. **Hostile** — DUPLICATE of Batch-057
+2. Hubris
+3. Humane
+4. **Humble** — DUPLICATE of Batch-057
+5. **Humid** — DUPLICATE of Batch-004
+6. Hybrid
+7. Hyperbole
+8. Hypocrisy
+9. **Hypothetical** — DUPLICATE of Batch-057
+10. Iconoclast
+11. Idiosyncrasy
+12. Idolize
+13. Ignominious
+14. Illicit
+15. Illuminate
+16. Illusion
+17. Imbibe
+18. Immaculate
+19. **Imminent** — DUPLICATE of Batch-005
+20. Immobile
+21. Immoderate
+22. Immolate
+23. Immortal
+24. Immutable
+25. **Impair** — DUPLICATE of Batch-058
+26. Impalpable
+27. Impart
+28. **Impartial** — DUPLICATE of Batch-058
+29. Impassable
+30. Impassioned
+31. Impassive
+32. **Hurry along** — DUPLICATE of Batch-015
+33. **Iron out** — DUPLICATE of Batch-015
+34. **Isolate from** — DUPLICATE of Batch-015
+35. **Issue forth** — DUPLICATE of Batch-015
+36. **Jack up** — DUPLICATE of Batch-015
+37. Join in
+38. Jive with
+39. **Jot down** — DUPLICATE of Batch-015
+40. **Jump at** — DUPLICATE of Batch-015
+41. **Jump in** — DUPLICATE of Batch-015
+42. **Jump to (conclusions)** — DUPLICATE of Batch-015
+43. **Keep at** — DUPLICATE of Batch-015
+44. **Keep away** — DUPLICATE of Batch-015
+45. **Keep back** — DUPLICATE of Batch-015
+46. **Keep down** — DUPLICATE of Batch-016
+47. **Keep from** — DUPLICATE of Batch-016
+48. **Keep in with** — DUPLICATE of Batch-016
+49. **Keep off** — DUPLICATE of Batch-016
+50. **Keep on** — DUPLICATE of Batch-016
+
+
+
+## Level 1 — Batch 019 (50 headwords; reconciled)
+
+1. Impeccable
+2. Impecunious
+3. Impediment
+4. Impel
+5. Impending
+6. Impenetrable
+7. Imperative
+8. Imperceptible
+9. Imperial
+10. Imperious
+11. Impertinent
+12. Impetuous
+13. Impetus
+14. Impinge
+15. Implacable
+16. Implant
+17. Implausible
+18. **Implement** — DUPLICATE of Batch-058
+19. Implicate
+20. **Implicit** — DUPLICATE of Batch-058
+21. Implore
+22. **Imply** — DUPLICATE of Batch-058
+23. Impolitic
+24. Importunate
+25. Imposing
+26. Impotent
+27. Imprecate
+28. Impregnable
+29. Impromptu
+30. Imprudent
+31. Impudent
+32. Impugn
+33. Impulsive
+34. Inane
+35. Inanimate
+36. Inaugurate
+37. Incalculable
+38. Incandescence
+39. Incarcerate
+40. **Incessant** — DUPLICATE of Batch-005
+41. Inchoate
+42. **Keep out** — DUPLICATE of Batch-016
+43. **Keep up** — DUPLICATE of Batch-016
+44. **Kick off** — DUPLICATE of Batch-016
+45. **Knuckle down** — DUPLICATE of Batch-016
+46. **Lay out** — DUPLICATE of Batch-016
+47. **Let down** — DUPLICATE of Batch-016
+48. **Look after** — DUPLICATE of Batch-016
+49. **Look into** — DUPLICATE of Batch-016
+50. **Log on** — DUPLICATE of Batch-016
+
