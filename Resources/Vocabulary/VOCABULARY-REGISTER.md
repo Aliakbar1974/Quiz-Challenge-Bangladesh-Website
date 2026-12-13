@@ -176,6 +176,63 @@
 
 # Vocabulary Library — Master Duplicate Register
 
+## Level 2 — Batch 065 (50 items)
+
+1. Pace
+2. Package
+3. Packaging
+4. Painful
+5. Painfully
+6. Painless
+7. Palace
+8. Palette
+9. Palm
+10. Pamphlet
+11. Panorama
+12. Parade
+13. Paramedic
+14. Paramedical
+15. Parcel
+16. Particular
+17. Particularly
+18. Pediatric
+19. Pedagogical
+20. Pivotal
+21. Pessimism
+22. Paternity
+23. Passion
+24. Passionately
+25. Partly
+26. Participatory
+27. Particle
+28. Passport
+29. Patch
+30. Pause
+31. Payment
+32. Peaceful
+33. Peacefully
+34. Peculiar
+35. Peer
+36. Penalty
+37. Perfectly
+38. Performance
+39. Performer
+40. Periodic
+41. Periodically
+42. Permission
+43. Permit
+44. Persistent
+45. Persistently
+46. Petition
+47. Pharmacy
+48. Phenomenon
+49. Philosophical
+50. Persuasive
+
+Batch 065 contains 50 P vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate headwords were checked against all entries currently documented in the Vocabulary Register; no exact headword duplicates were found. The historical register still has known gaps in some older batches, so this check cannot guarantee that no unregistered legacy page contains a duplicate.
+
+
+
 **Level 1 — Batch 038 (50 unique headwords)**
 
 1. Capability
