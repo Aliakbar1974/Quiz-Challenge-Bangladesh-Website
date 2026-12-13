@@ -176,6 +176,61 @@
 
 # Vocabulary Library — Master Duplicate Register
 
+## Level 2 — Batch 069 (50 items)
+
+1. Tabulate
+2. Tactful
+3. Tactfully
+4. Tactless
+5. Tactlessness
+6. Tactical
+7. Tactically
+8. Tactic
+9. Tailor
+10. Tailored
+11. Tailoring
+12. Tally
+13. Tangible
+14. Tangibly
+15. Tangibility
+16. Tangle
+17. Tangled
+18. Tanker
+19. Tantalise
+20. Tantalising
+21. Tantalisingly
+22. Tapestry
+23. Tariff
+24. Tarry
+25. Task
+26. Taskforce
+27. Taxable
+28. Taxation
+29. Taxpayer
+30. Technical
+31. Technicality
+32. Technically
+33. Technician
+34. Technique
+35. Technological
+36. Technology
+37. Tedious
+38. Tediously
+39. Tediousness
+40. Telecommunication
+41. Teleconference
+42. Telemetry
+43. Temperament
+44. Temperamental
+45. Temperance
+46. Temperate
+47. Temper
+48. Tempered
+49. Tempest
+50. Template
+
+Batch 069 contains 50 T vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Entries were checked against the headwords currently documented in the Vocabulary Register; no exact headword collisions were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
 ## Level 2 — Batch 068 (50 items)
 
 1. Safeguard
