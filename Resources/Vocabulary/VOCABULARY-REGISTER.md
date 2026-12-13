@@ -2215,6 +2215,62 @@ Batch 062 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, syn
 Batch 063 contains 50 N vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. The 50 headwords were checked against all entries currently documented in this register; no exact headword duplicates were found. The historical register still has known gaps in some older batches, so this check cannot guarantee that no unregistered legacy page contains a duplicate.
 
 
+## Level 2 — Batch 064 (50 items)
+
+1. Oasis
+2. Oatmeal
+3. Objection
+4. Objectionable
+5. Objectively
+6. Objector
+7. Obliviousness
+8. Observance
+9. Observation
+10. Observational
+11. Observer
+12. Obsessive
+13. Obsessively
+14. Obsessional
+15. Obstructive
+16. Obstructionist
+17. Obtain
+18. Obtainable
+19. Occurrence
+20. Oceanic
+21. Octagonal
+22. Octagon
+23. Octave
+24. Oddity
+25. Oddly
+26. Oddness
+27. Offence
+28. Offensive
+29. Offensively
+30. Offender
+31. Offhand
+32. Offhandedly
+33. Officiate
+34. Officially
+35. Offset
+36. Offshoot
+37. Offshore
+38. Offside
+39. Offstage
+40. Ongoing
+41. Onlooker
+42. Onward
+43. Opacity
+44. Opener
+45. Opening
+46. Operable
+47. Operative
+48. Operationally
+49. Opposing
+50. Opposite
+
+Batch 064 contains 50 O vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. The 50 headwords were checked against all entries currently documented in this register; no exact headword duplicates were found. The historical register still has known gaps in some older batches, so this check cannot guarantee that no unregistered legacy page contains a duplicate.
+
+
 # Historical reconciliation: Level-01 Batches 012–037
 
 
