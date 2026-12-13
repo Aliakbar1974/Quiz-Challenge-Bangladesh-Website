@@ -176,6 +176,62 @@
 
 # Vocabulary Library — Master Duplicate Register
 
+## Level 2 — Batch 068 (50 items)
+
+1. Safeguard
+2. Salary
+3. Sample
+4. Sanitary
+5. Sanitation
+6. Satellite
+7. Satisfactory
+8. Satisfy
+9. Scenario
+10. Schedule
+11. Scheme
+12. Scholarship
+13. Scientific
+14. Scientist
+15. Scope
+16. Score
+17. Screen
+18. Screening
+19. Script
+20. Sector
+21. Secure
+22. Security
+23. Seek
+24. Selection
+25. Selective
+26. Self-confidence
+27. Self-discipline
+28. Self-esteem
+29. Self-reliance
+30. Seminar
+31. Senior
+32. Sensible
+33. Sensitivity
+34. Sensitive
+35. Separate
+36. Separation
+37. Sequence
+38. Series
+39. Service
+40. Settlement
+41. Severe
+42. Severity
+43. Shelter
+44. Shortage
+45. Significance
+46. Significant
+47. Simplify
+48. Simultaneously
+49. Skill
+50. Skilled
+
+Batch 068 contains 50 S vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Entries were checked against the headwords currently documented in the Vocabulary Register; no exact headword collisions were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
+
 ## Level 2 — Batch 067 (50 items)
 
 1. Radiant
