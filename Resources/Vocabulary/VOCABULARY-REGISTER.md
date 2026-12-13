@@ -2159,6 +2159,62 @@ Batch 061 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, syn
 Batch 062 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Candidate headwords were checked against the documented Vocabulary Register; the historical register remains incomplete for some older batches, so complete library-wide deduplication cannot be guaranteed.
 
 
+## Level 2 — Batch 063 (50 items)
+
+1. Narcotic
+2. Nasal
+3. Nationalism
+4. Nationalist
+5. Nationality
+6. Nationalization
+7. Nationhood
+8. Naturalist
+9. Naturalization
+10. Navigable
+11. Navigation
+12. Navigator
+13. Naval
+14. Nautical
+15. Nausea
+16. Nauseous
+17. Neatness
+18. Nectar
+19. Nectarine
+20. Needle
+21. Needless
+22. Neglectful
+23. Negligence
+24. Negotiable
+25. Negotiator
+26. Neighbour
+27. Neighbourliness
+28. Neither
+29. Nephew
+30. Nerve
+31. Nervousness
+32. Nestle
+33. Nestling
+34. Networking
+35. Neutrality
+36. Neutralisation
+37. Newborn
+38. Newcomer
+39. Newsworthy
+40. Newsletter
+41. Newspaper
+42. Nightfall
+43. Nightingale
+44. Nightlife
+45. Nightly
+46. Nitrogen
+47. Nitrate
+48. Nitty-gritty
+49. Nonsensical
+50. Nonverbal
+
+Batch 063 contains 50 N vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. The 50 headwords were checked against all entries currently documented in this register; no exact headword duplicates were found. The historical register still has known gaps in some older batches, so this check cannot guarantee that no unregistered legacy page contains a duplicate.
+
+
 # Historical reconciliation: Level-01 Batches 012–037
 
 
