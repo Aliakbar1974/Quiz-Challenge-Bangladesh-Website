@@ -176,6 +176,61 @@
 
 # Vocabulary Library — Master Duplicate Register
 
+## Level 2 — Batch 070 (50 items)
+
+1. Unacceptable
+2. Unaccompanied
+3. Unaccountable
+4. Unaccustomed
+5. Unacknowledged
+6. Unannounced
+7. Unanswered
+8. Unappealing
+9. Unavoidable
+10. Unaware
+11. Unbalanced
+12. Unbiased
+13. Unblemished
+14. Uncertain
+15. Uncertainty
+16. Uncharacteristic
+17. Uncivil
+18. Unclaimed
+19. Unclassified
+20. Uncomfortable
+21. Uncommon
+22. Unconditionally
+23. Unconscious
+24. Unconstitutional
+25. Uncontrollable
+26. Uncontrolled
+27. Unconventional
+28. Uncooperative
+29. Uncoordinated
+30. Undeniable
+31. Underdeveloped
+32. Underestimate
+33. Underfunded
+34. Underground
+35. Underlying
+36. Underprivileged
+37. Underscore
+38. Undertake
+39. Undertaking
+40. Underwater
+41. Uneasy
+42. Uneconomical
+43. Unemployed
+44. Unemployment
+45. Unethical
+46. Uneven
+47. Unexpected
+48. Unexplained
+49. Unfair
+50. Unfamiliar
+
+Batch 070 contains 50 U vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Entries were checked against the headwords currently documented in the Vocabulary Register; no exact headword collisions were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
 ## Level 2 — Batch 069 (50 items)
 
 1. Tabulate
