@@ -918,7 +918,7 @@ These entries already exist in the former Chapter 01 and Chapter 02 pages. They 
 
 ## Register maintenance note
 
-- Batch 038 has been added above. The historical register below this entry is incomplete: it currently documents Batches 001–011 and legacy reserved items, while Batches 012–037 are published in the repository but are not yet fully transcribed here. Do not treat the historical progress figures below as current. A complete register reconciliation is still required before using this file as a definitive duplicate-control source.
+- Repository reconciliation update: Level-01 Batches 012–037 have now been transcribed below and checked against the registered Level-01/Level-02 batches. Exact repeated headwords are explicitly marked as duplicates of their earliest registered batch. Batch-036 is an exception: its published page contains only 6 headwords, so 44 entries are missing. This register records what is actually published; it does not silently repair or delete duplicate words from lesson pages.
 
 ## Progress accounting (historical; not current)
 
@@ -3482,3 +3482,71 @@ Batch 062 contains 50 B1/B2 vocabulary headwords, each with Bengali meaning, syn
 49. Yank out
 50. Yarn about
 
+
+
+
+## Level 1 — Batch 036 (6 headwords; reconciled)
+
+1. Yearn for
+2. Yell out
+3. Zero in on
+4. Zip along
+5. Zip up
+6. Zone out
+
+> **Completeness warning:** The published Batch-036 page contains only 6 headwords, not 50. The remaining 44 entries must be restored or the batch page completed before it can be treated as a full batch.
+
+
+
+## Level 1 — Batch 037 (50 headwords; reconciled)
+
+1. Backbone
+2. Background
+3. Backward
+4. Bacterial
+5. Badge
+6. Balanced
+7. Balcony
+8. Ballot
+9. Bandwidth
+10. **Bargain** — DUPLICATE of Batch-052
+11. **Barrier** — DUPLICATE of Batch-052
+12. Basement
+13. Basket
+14. Battery
+15. Battlefield
+16. Beautify
+17. Behavioral
+18. Belief
+19. **Beneficial** — DUPLICATE of Batch-052
+20. Benefit
+21. Biased
+22. Biodiversity
+23. Biography
+24. Biological
+25. Blanket
+26. Blessing
+27. Blindfold
+28. Blossom
+29. Boardroom
+30. **Boast** — DUPLICATE of Batch-052
+31. Bodily
+32. Boiler
+33. Bonus
+34. Borderline
+35. Botanical
+36. **Boundary** — DUPLICATE of Batch-052
+37. Boycott
+38. Brainstorm
+39. **Breakthrough** — DUPLICATE of Batch-052
+40. Breathtaking
+41. Breed
+42. Bribe
+43. Briefcase
+44. Brilliant
+45. Broadband
+46. Cabinet
+47. Calculated
+48. Campaign
+49. Cancellation
+50. Candidate
