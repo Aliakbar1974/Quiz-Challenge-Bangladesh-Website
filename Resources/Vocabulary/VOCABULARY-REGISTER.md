@@ -176,6 +176,61 @@
 
 # Vocabulary Library — Master Duplicate Register
 
+## Level 2 — Batch 071 (50 items)
+
+1. Vacancy
+2. Vacate
+3. Vacation
+4. Vaccinate
+5. Vaccination
+6. Vaccine
+7. Vague
+8. Vaguely
+9. Vagueness
+10. Validate
+11. Validation
+12. Validity
+13. Valuable
+14. Valuation
+15. Value
+16. Valueless
+17. Van
+18. Vanishing
+19. Variable
+20. Variability
+21. Variance
+22. Variant
+23. Varied
+24. Various
+25. Variously
+26. Vary
+27. Varying
+28. Vast
+29. Vastly
+30. Vastness
+31. Vegetable
+32. Vegetarian
+33. Vegetation
+34. Vehicle
+35. Veil
+36. Veiled
+37. Velocity
+38. Velvety
+39. Veneration
+40. Venomous
+41. Ventilate
+42. Ventilation
+43. Venture
+44. Venturesome
+45. Venue
+46. Verbal
+47. Verbally
+48. Verdict
+49. Verification
+50. Versatile
+
+Batch 071 contains 50 V vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Entries were checked against the headwords currently documented in the Vocabulary Register; no exact headword collisions were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
 ## Level 2 — Batch 070 (50 items)
 
 1. Unacceptable
