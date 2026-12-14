@@ -178,6 +178,62 @@
 
 # Vocabulary Library — Master Duplicate Register
 
+## Level 2 — Batch 075 (50 items)
+
+1. Babysit
+2. Babysitter
+3. Backdate
+4. Backdrop
+5. Backfire
+6. Backlash
+7. Backlog
+8. Backpack
+9. Backtrack
+10. Bacterium
+11. Baffled
+12. Bailout
+13. Bait
+14. Baleful
+15. Ballad
+16. Ballast
+17. Ballet
+18. Balloon
+19. Balmy
+20. Bandage
+21. Bankrupt
+22. Bankruptcy
+23. Banner
+24. Barbaric
+25. Barefoot
+26. Bargaining
+27. Barricade
+28. Barrister
+29. Barter
+30. Basin
+31. Bask
+32. Bastion
+33. Batch
+34. Bathe
+35. Battalion
+36. Beacon
+37. Beckon
+38. Bedrock
+39. Befriend
+40. Belated
+41. Belittle
+42. Belligerence
+43. Belongings
+44. Benevolence
+45. Bequeath
+46. Bereavement
+47. Beseech
+48. Besiege
+49. Bestow
+50. Betrayal
+
+Batch 075 contains 50 B vocabulary headwords, each with Bengali meaning, synonyms, definition, three English example sentences with Bengali translations, and a Cambridge Dictionary link. Entries were checked against the headwords currently documented in the Vocabulary Register; no exact headword collisions were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
+
 ## Level 2 — Batch 074 (50 items)
 
 1. Zestful
