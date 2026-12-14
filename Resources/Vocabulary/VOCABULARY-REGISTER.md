@@ -178,6 +178,62 @@
 
 # Vocabulary Library — Master Duplicate Register
 
+## Level 2 — Batch 074 (50 items)
+
+1. Zestful
+2. Zigzag
+3. Zillion
+4. Zillionaire
+5. Zonal
+6. Zoology
+7. Zoological
+8. Zoologist
+9. Zoom
+10. Zucchini
+11. Abandon
+12. Abandonment
+13. Abbreviate
+14. Abbreviation
+15. Abdicate
+16. Abdication
+17. Abduct
+18. Abduction
+19. Abnormal
+20. Abnormally
+21. Abnormality
+22. Abolish
+23. Abolition
+24. Abolitionist
+25. Abominable
+26. Abominably
+27. Abomination
+28. Abort
+29. Abortion
+30. Abrupt
+31. Abruptness
+32. Absentee
+33. Absenteeism
+34. Absorbent
+35. Absorbing
+36. Absorption
+37. Abstain
+38. Abstention
+39. Abstinence
+40. Acknowledge
+41. Acknowledgement
+42. Acclaim
+43. Acclimatise
+44. Acclimatization
+45. Acoustic
+46. Acoustics
+47. Acquittal
+48. Acquit
+49. Abridge
+50. Abridgement
+
+Batch 074 contains 50 vocabulary headwords (10 Z-words and 40 A-words), each with Bengali meaning, synonyms, definition, three English example sentences with Bengali translations, and a Cambridge Dictionary link. Entries were checked against the headwords currently documented in the Vocabulary Register; no exact headword collisions were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
+
 ## Level 2 — Batch 073 (50 items)
 
 1. X-axis
