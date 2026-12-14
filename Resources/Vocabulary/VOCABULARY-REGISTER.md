@@ -1,3 +1,58 @@
+## Level 2 — Batch 072 (50 items)
+
+1. Wage
+2. Wager
+3. Wail
+4. Waive
+5. Waiver
+6. Wakeful
+7. Wakefulness
+8. Walkout
+9. Wander
+10. Wanderer
+11. Ward
+12. Wardrobe
+13. Warehouse
+14. Warfare
+15. Warmhearted
+16. Warmth
+17. Warranted
+18. Warranty
+19. Washable
+20. Wasteful
+21. Wastefulness
+22. Watchful
+23. Watchfulness
+24. Waterfall
+25. Waterlogged
+26. Waterproof
+27. Watershed
+28. Watertight
+29. Waterway
+30. Wavelength
+31. Weaken
+32. Weakness
+33. Wealth
+34. Wealthy
+35. Weary
+36. Weariness
+37. Weave
+38. Weaver
+39. Wedding
+40. Weed
+41. Weekly
+42. Welfare
+43. Well-being
+44. Well-informed
+45. Well-known
+46. Well-founded
+47. Well-maintained
+48. Well-preserved
+49. Wholesome
+50. Widespread
+
+Batch 072 contains 50 W vocabulary headwords, each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Entries were checked against the headwords currently documented in the Vocabulary Register; no exact headword collisions were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
 **Level 1 — Batch 048 (50 items)**
 
 1. Overboard
