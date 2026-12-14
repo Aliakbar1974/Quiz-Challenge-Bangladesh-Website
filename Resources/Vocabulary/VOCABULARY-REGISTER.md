@@ -178,6 +178,61 @@
 
 # Vocabulary Library — Master Duplicate Register
 
+## Level 2 — Batch 073 (50 items)
+
+1. X-axis
+2. Xenon
+3. Xenophobia
+4. Xenophobic
+5. Xerophyte
+6. Xylem
+7. Xylophone
+8. Y-axis
+9. Yacht
+10. Yachting
+11. Yachtsman
+12. Yard
+13. Yardage
+14. Yardstick
+15. Yawn
+16. Yawning
+17. Yearbook
+18. Year-end
+19. Yearling
+20. Yearly
+21. Year-round
+22. Yearning
+23. Yeast
+24. Yeasty
+25. Yell
+26. Yellow
+27. Yellowish
+28. Yellowing
+29. Yelp
+30. Yesterday
+31. Yesteryear
+32. Yet
+33. Yield
+34. Yielding
+35. Yoga
+36. Yogi
+37. Yogurt
+38. Yolk
+39. Young
+40. Younger
+41. Youngest
+42. Youngster
+43. Youth
+44. Youthful
+45. Youthfully
+46. Youthfulness
+47. Yule
+48. Yuletide
+49. Yummy
+50. Yonder
+
+Batch 073 contains 50 X–Y vocabulary headwords (7 X-words and 43 Y-words), each with Bengali meaning, synonyms, definition, three contextual English examples with Bengali translations, and a Cambridge Dictionary link. Entries were checked against the headwords currently documented in the Vocabulary Register; no exact headword collisions were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
 ## Level 2 — Batch 072 (50 items)
 
 1. Wage
