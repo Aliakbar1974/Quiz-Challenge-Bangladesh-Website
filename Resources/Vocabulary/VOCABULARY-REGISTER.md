@@ -178,6 +178,61 @@
 
 # Vocabulary Library — Master Duplicate Register
 
+## Level 2 — Batch 082 (50 items)
+
+1. Iconography
+2. Iconoclastic
+3. Ideologue
+4. Idiomatic
+5. Idolatry
+6. Ignoble
+7. Illiberal
+8. Illumination
+9. Illuminating
+10. Illusive
+11. Imbroglio
+12. Imbue
+13. Immaterial
+14. Immensity
+15. Immoral
+16. Immorality
+17. Immortalize
+18. Immortality
+19. Immunization
+20. Immunize
+21. Immunologist
+22. Impassively
+23. Iniquity
+24. Ideation
+25. Ideational
+26. Idiocy
+27. Imprecisely
+28. Imprecision
+29. Inefficacy
+30. Inexorably
+31. Infallibility
+32. Infiltrate
+33. Infiltration
+34. Incentivize
+35. Incidence
+36. Inclination
+37. Inclusion
+38. Incorporation
+39. Incremental
+40. Indignation
+41. Induction
+42. Ineffective
+43. Inefficient
+44. Inferior
+45. Infrastructure
+46. Inhibition
+47. Innovative
+48. Insightful
+49. Insufficient
+50. Integration
+
+Batch 082 contains 50 I vocabulary headwords, each with Bengali meaning, English synonyms, a simple definition, three contextual English example sentences with Bengali translations, and a Cambridge Dictionary link. The list was checked against the headwords currently documented in the Vocabulary Register; no exact headword collisions were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
 ## Level 2 — Batch 081 (50 items)
 
 1. Haphazardly
