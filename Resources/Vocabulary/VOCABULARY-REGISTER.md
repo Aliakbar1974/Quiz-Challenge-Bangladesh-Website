@@ -178,6 +178,61 @@
 
 # Vocabulary Library — Master Duplicate Register
 
+## Level 2 — Batch 081 (50 items)
+
+1. Haphazardly
+2. Hailstone
+3. Hailstorm
+4. Hallucinate
+5. Hallucination
+6. Hallucinatory
+7. Haltingly
+8. Handcraft
+9. Handcrafted
+10. Handily
+11. Handiwork
+12. Handout
+13. Handwritten
+14. Hardiness
+15. Hardliner
+16. Hardline
+17. Headway
+18. Hearten
+19. Heartening
+20. Heartfelt
+21. Heartily
+22. Heartiness
+23. Heartrending
+24. Heartwarming
+25. Heedfully
+26. Heedfulness
+27. Heighten
+28. Heightened
+29. Heightening
+30. Heirloom
+31. Heliocentric
+32. Hemisphere
+33. Hemorrhage
+34. Hemorrhagic
+35. Herbarium
+36. Herbivore
+37. Herbivorous
+38. Heroically
+39. Heroism
+40. Hesitant
+41. Hesitantly
+42. Hesitation
+43. Heterodox
+44. Heterodoxy
+45. Heterogeneity
+46. Hibernation
+47. Hibernating
+48. Horticultural
+49. Horticulturist
+50. Hothouse
+
+Batch 081 contains 50 H vocabulary headwords, each with Bengali meaning, English synonyms, a simple definition, three example sentences with Bengali translations, and a Cambridge Dictionary link. Entries were checked against all headwords currently documented in the Vocabulary Register; no exact headword collisions were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
 ## Level 2 — Batch 080 (50 items)
 
 1. Gait
