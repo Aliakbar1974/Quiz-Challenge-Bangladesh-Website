@@ -178,6 +178,61 @@
 
 # Vocabulary Library — Master Duplicate Register
 
+## Level 2 — Batch 078 (50 items)
+
+1. Eavesdrop
+2. Eavesdropper
+3. Eavesdropping
+4. Echelon
+5. Ecumenical
+6. Edgy
+7. Edginess
+8. Edict
+9. Edification
+10. Edifying
+11. Efface
+12. Effacement
+13. Effervescent
+14. Effervescence
+15. Effete
+16. Efficacious
+17. Effigy
+18. Efflorescence
+19. Effortless
+20. Effortlessly
+21. Effortlessness
+22. Effulgent
+23. Egalitarian
+24. Egalitarianism
+25. Egregiously
+26. Elaboration
+27. Elated
+28. Elation
+29. Elbowroom
+30. Elector
+31. Elective
+32. Elegiac
+33. Elegy
+34. Elucidation
+35. Elusiveness
+36. Emaciated
+37. Emaciation
+38. Emancipate
+39. Emancipation
+40. Embargo
+41. Embark
+42. Embarkation
+43. Embattled
+44. Embellishment
+45. Embezzle
+46. Embezzlement
+47. Embezzler
+48. Emblematic
+49. Embodied
+50. Embolden
+
+Batch 078 contains 50 E vocabulary headwords, each with Bengali meaning, English synonyms, a simple definition, three contextual English example sentences with Bengali translations, and a Cambridge Dictionary link. Entries were checked against all headwords currently documented in the Vocabulary Register; no exact headword collisions were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
 ## Level 2 — Batch 077 (50 items)
 
 1. Dabble
