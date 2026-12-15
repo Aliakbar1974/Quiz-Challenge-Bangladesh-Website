@@ -178,6 +178,61 @@
 
 # Vocabulary Library — Master Duplicate Register
 
+## Level 2 — Batch 080 (50 items)
+
+1. Gait
+2. Gallant
+3. Gallantry
+4. Garrison
+5. Gawk
+6. Gazette
+7. Germane
+8. Germinal
+9. Gestation
+10. Gestural
+11. Gild
+12. Gilded
+13. Glean
+14. Glimmering
+15. Glistening
+16. Glitch
+17. Gloom
+18. Gloomily
+19. Gloomy
+20. Glower
+21. Glowering
+22. Glum
+23. Glumly
+24. Glumness
+25. Goading
+26. Gaffe
+27. Gale
+28. Gallop
+29. Gambol
+30. Gangrene
+31. Garish
+32. Gargantuan
+33. Gargle
+34. Gauntlet
+35. Gazebo
+36. Gelatin
+37. Gelatinous
+38. Generality
+39. Generalize
+40. Generalization
+41. Generational
+42. Genially
+43. Geniality
+44. Genotype
+45. Geothermal
+46. Germination
+47. Germicidal
+48. Germicide
+49. Gestate
+50. Gilding
+
+Batch 080 contains 50 G vocabulary headwords, each with Bengali meaning, English synonyms, a simple definition, three example sentences with Bengali translations, and a Cambridge Dictionary link. Entries were checked against all headwords currently documented in the Vocabulary Register; no exact headword collisions were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
 ## Level 2 — Batch 079 (50 items)
 
 1. Fabricate
