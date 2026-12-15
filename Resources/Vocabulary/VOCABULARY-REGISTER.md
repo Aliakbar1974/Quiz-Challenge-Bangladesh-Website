@@ -178,6 +178,61 @@
 
 # Vocabulary Library — Master Duplicate Register
 
+## Level 2 — Batch 076 (50 items)
+
+1. Calibrate
+2. Calibration
+3. Calibre
+4. Callousness
+5. Calmness
+6. Camouflage
+7. Canal
+8. Canary
+9. Canine
+10. Cannibal
+11. Cannibalism
+12. Canonical
+13. Canon
+14. Canopy
+15. Canteen
+16. Canvas
+17. Capable
+18. Capacious
+19. Capitalism
+20. Capitalist
+21. Capitalize
+22. Capitalization
+23. Capitulation
+24. Capriciously
+25. Captivating
+26. Captivation
+27. Caravan
+28. Carbon
+29. Cardiac
+30. Cardinal
+31. Carefree
+32. Caregiver
+33. Careless
+34. Carelessness
+35. Carnival
+36. Carpenter
+37. Carpentry
+38. Carrion
+39. Cartilage
+40. Cartographer
+41. Cartography
+42. Cascade
+43. Caste
+44. Casual
+45. Casually
+46. Catastrophe
+47. Catastrophic
+48. Cater
+49. Catharsis
+50. Causal
+
+Batch 076 contains 50 C vocabulary headwords, each with Bengali meaning, English synonyms, a simple definition, three contextual English example sentences with Bengali translations, and a Cambridge Dictionary link. Entries were checked against all headwords currently documented in the Vocabulary Register; no exact headword collisions were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
 ## Level 2 — Batch 075 (50 items)
 
 1. Babysit
