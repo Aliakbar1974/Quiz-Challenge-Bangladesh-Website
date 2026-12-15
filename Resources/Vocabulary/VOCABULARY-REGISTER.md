@@ -178,6 +178,61 @@
 
 # Vocabulary Library — Master Duplicate Register
 
+## Level 2 — Batch 083 (50 items)
+
+1. Jejune
+2. Jejunely
+3. Jingoist
+4. Jingoistic
+5. Jingoistically
+6. Jollity
+7. Jolliness
+8. Jolly
+9. Jollily
+10. Jollification
+11. Jostle
+12. Jostler
+13. Jostling
+14. Jolting
+15. Jolted
+16. Jolty
+17. Jounce
+18. Jouncy
+19. Jouncing
+20. Jut
+21. Jutting
+22. Jutty
+23. Javelin
+24. Jawbone
+25. Jaywalk
+26. Jaywalker
+27. Jaywalking
+28. Jiffy
+29. Jiggle
+30. Jiggly
+31. Jitter
+32. Jitteriness
+33. Jitterbug
+34. Jitterbugging
+35. Jib
+36. Jibe
+37. Jibing
+38. Jabber
+39. Jabberer
+40. Jabbering
+41. Jacketed
+42. Jackknife
+43. Jackboot
+44. Jackbooted
+45. Jackal
+46. Jackdaw
+47. Jackfruit
+48. Jackhammer
+49. Jacquard
+50. Jalopy
+
+Batch 083 contains 50 J vocabulary headwords, each with Bengali meaning, English synonyms, a simple definition, three contextual English example sentences with Bengali translations, and a Cambridge Dictionary link. The list was checked against the headwords currently documented in the Vocabulary Register; no exact headword collisions were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
 ## Level 2 — Batch 082 (50 items)
 
 1. Iconography
