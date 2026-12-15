@@ -178,6 +178,61 @@
 
 # Vocabulary Library — Master Duplicate Register
 
+## Level 2 — Batch 079 (50 items)
+
+1. Fabricate
+2. Fabrication
+3. Facetiously
+4. Facetiousness
+5. Facsimile
+6. Factional
+7. Factionalism
+8. Factitious
+9. Factotum
+10. Fallaciously
+11. Fallacy
+12. Fallibility
+13. Faltering
+14. Falteringly
+15. Fanatical
+16. Fanatically
+17. Fanaticism
+18. Fanciful
+19. Fancifully
+20. Fancifulness
+21. Fanfare
+22. Farcically
+23. Farcicality
+24. Far-reaching
+25. Fastidious
+26. Fastidiously
+27. Fastidiousness
+28. Fathomless
+29. Fathomable
+30. Feasibly
+31. Feckless
+32. Fecklessly
+33. Fecklessness
+34. Fecund
+35. Fecundity
+36. Fecundate
+37. Fecundation
+38. Felicitously
+39. Felicitate
+40. Felicitation
+41. Ferociously
+42. Ferocity
+43. Fervently
+44. Fervour
+45. Fervid
+46. Fervidly
+47. Fervency
+48. Fetid
+49. Fetidly
+50. Fetidness
+
+Batch 079 contains 50 F vocabulary headwords, each with Bengali meaning, English synonyms, a simple definition, three contextual English example sentences with Bengali translations, and a Cambridge Dictionary link. Entries were checked against all headwords currently documented in the Vocabulary Register; no exact headword collisions were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
 ## Level 2 — Batch 078 (50 items)
 
 1. Eavesdrop
