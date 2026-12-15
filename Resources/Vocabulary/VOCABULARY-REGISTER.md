@@ -178,6 +178,61 @@
 
 # Vocabulary Library — Master Duplicate Register
 
+## Level 2 — Batch 084 (50 items)
+
+1. Keepsake
+2. Kerfuffle
+3. Kerchief
+4. Keystone
+5. Kindling
+6. Kindliness
+7. Kinetic
+8. Kinetically
+9. Kinesthetic
+10. Kleptocracy
+11. Kleptomaniac
+12. Klutz
+13. Knackered
+14. Knapsack
+15. Knavery
+16. Knavish
+17. Knave
+18. Kneading
+19. Kneecap
+20. Kneeling
+21. Knell
+22. Knick-knack
+23. Knowledgeably
+24. Knowingly
+25. Knowledgeability
+26. Knoll
+27. Knotless
+28. Knotted
+29. Kook
+30. Kooky
+31. Kosher
+32. Kvetch
+33. Kvetching
+34. Kibosh
+35. Kickback
+36. Kick-start
+37. Killjoy
+38. Kiln
+39. Kilter
+40. Kingpin
+41. Kingdom
+42. Kingmaker
+43. Kingly
+44. Kingfisher
+45. Kinsfolk
+46. Kith
+47. Knuckle
+48. Knucklehead
+49. Kaleidoscope
+50. Kibitz
+
+Batch 084 contains 50 K vocabulary headwords, each with Bengali meaning, English synonyms, a simple definition, three contextual English example sentences with Bengali translations, and a Cambridge Dictionary link. The list was checked against the headwords currently documented in the Vocabulary Register; no exact headword collisions were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
 ## Level 2 — Batch 083 (50 items)
 
 1. Jejune
