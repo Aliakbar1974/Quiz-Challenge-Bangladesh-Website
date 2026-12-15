@@ -178,6 +178,61 @@
 
 # Vocabulary Library — Master Duplicate Register
 
+## Level 2 — Batch 077 (50 items)
+
+1. Dabble
+2. Dainty
+3. Dampen
+4. Dampening
+5. Dangle
+6. Daunt
+7. Daunting
+8. Dauntingly
+9. Dawdle
+10. Dazzling
+11. Deactivate
+12. Deactivation
+13. Deaden
+14. Deadlock
+15. Deafening
+16. Decadence
+17. Decadent
+18. Decadently
+19. Decanter
+20. Decant
+21. Decibel
+22. Deciduous
+23. Decimation
+24. Decimate
+25. Decipher
+26. Decipherable
+27. Decisively
+28. Decisiveness
+29. Decompose
+30. Decomposition
+31. Decor
+32. Decoration
+33. Decorative
+34. Decorator
+35. Decorous
+36. Decree
+37. Decrepitude
+38. Decriminalize
+39. Dedicate
+40. Deduct
+41. Deductible
+42. Deductive
+43. Deem
+44. Defamation
+45. Defamatory
+46. Defame
+47. Default
+48. Defaulter
+49. Defective
+50. Defection
+
+Batch 077 contains 50 D vocabulary headwords, each with Bengali meaning, English synonyms, a simple definition, three contextual English example sentences with Bengali translations, and a Cambridge Dictionary link. Entries were checked against all headwords currently documented in the Vocabulary Register; no exact headword collisions were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
 ## Level 2 — Batch 076 (50 items)
 
 1. Calibrate
