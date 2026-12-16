@@ -178,6 +178,63 @@
 
 # Vocabulary Library — Master Duplicate Register
 
+## Level 2 — Batch 086 (50 items)
+
+1. Magnanimity
+2. Magnanimously
+3. Magnate
+4. Magnitude
+5. Magnification
+6. Maladroit
+7. Maladroitly
+8. Malapropism
+9. Malcontent
+10. Malevolence
+11. Malevolently
+12. Malicious
+13. Maliciously
+14. Malice
+15. Malignant
+16. Malignancy
+17. Malignantly
+18. Malinger
+19. Malingerer
+20. Malingering
+21. Malleability
+22. Malnutrition
+23. Malnourished
+24. Mandate
+25. Manifestation
+26. Manifestly
+27. Manifesto
+28. Manipulative
+29. Manipulator
+30. Manifold
+31. Maneuver
+32. Maneuverable
+33. Maneuverability
+34. Maneuvering
+35. Mannerism
+36. Manslaughter
+37. Mantle
+38. Martial
+39. Martinet
+40. Martyr
+41. Martyrdom
+42. Martyrize
+43. Masquerade
+44. Masquerader
+45. Materialism
+46. Materialistic
+47. Materialize
+48. Materialization
+49. Maternal
+50. Maternity
+
+Batch 086 contains 50 M vocabulary headwords, each with Bengali meaning, English synonyms, a simple definition, three contextual English example sentences with Bengali translations, and a Cambridge Dictionary link. The headwords were checked against the documented Vocabulary Register; no exact collisions were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
+
+
 ## Level 2 — Batch 085 (50 items)
 
 1. Labyrinthine
