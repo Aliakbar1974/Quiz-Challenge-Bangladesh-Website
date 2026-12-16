@@ -1,3 +1,60 @@
+## Level 2 — Batch 090 (50 items)
+
+1. Quackery
+2. Quaff
+3. Quail
+4. Quadrangle
+5. Quadratic
+6. Quadrilateral
+7. Quadripartite
+8. Quadruped
+9. Quadrupedal
+10. Quadrennial
+11. Quadrant
+12. Quadrature
+13. Quake
+14. Quaking
+15. Qualm
+16. Qualmish
+17. Quantification
+18. Quantitatively
+19. Quantum
+20. Quarrelsome
+21. Quarrelsomely
+22. Quarrelsomeness
+23. Quarrying
+24. Quarryman
+25. Quarterfinal
+26. Quarterfinalist
+27. Quashing
+28. Quasi
+29. Quasi-judicial
+30. Quasi-scientific
+31. Quavering
+32. Queasy
+33. Queasily
+34. Queasiness
+35. Queerness
+36. Quelling
+37. Quenchless
+38. Querulous
+39. Querulously
+40. Querulousness
+41. Querist
+42. Quibbler
+43. Quibbling
+44. Quiescently
+45. Quietude
+46. Quietism
+47. Quietist
+48. Quietistic
+49. Quintessence
+50. Quenching
+
+Batch 090 contains 150 example sentences with Bengali translations. Q vocabulary is comparatively limited; this batch combines general, academic, scientific, mathematical, legal and literary terms. Headwords were checked against the currently documented Vocabulary Register; no exact duplicates were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
+---
+
 ## Level 2 — Batch 089 (50 items)
 
 1. Palatial
