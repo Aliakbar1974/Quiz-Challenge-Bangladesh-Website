@@ -1,3 +1,60 @@
+**Level 2 — Batch 088 (50 items)**
+
+1. Obscenity
+2. Obsolescence
+3. Obsolescent
+4. Obstetrician
+5. Obstetrics
+6. Obstinacy
+7. Obstinately
+8. Obtrusive
+9. Octogenarian
+10. Odyssey
+11. Offbeat
+12. Officiant
+13. Oligarch
+14. Oligarchic
+15. Oligopoly
+16. Oligopolistic
+17. Omnivore
+18. Omnivorous
+19. Oncology
+20. Oncologist
+21. Onslaught
+22. Ontological
+23. Ontology
+24. Opaqueness
+25. Open-ended
+26. Openness
+27. Operability
+28. Operant
+29. Oligarchism
+30. Oligarchically
+31. Onerously
+32. Onerousness
+33. Onwardness
+34. Opalescence
+35. Opalescent
+36. Operatically
+37. Operatic
+38. Operetta
+39. Operose
+40. Operoseness
+41. Operatively
+42. Ophthalmic
+43. Ophthalmologist
+44. Ophthalmology
+45. Ophthalmoscope
+46. Ophthalmoscopy
+47. Orchestrator
+48. Orchestration
+49. Orchestrate
+50. Orchestrated
+
+Batch 088 contains 150 English example sentences with Bengali translations. The selected headwords were checked against the documented register; no exact duplicates were found.
+
+---
+
 
 
 **Level 1 — Batch 048 (50 items)**
