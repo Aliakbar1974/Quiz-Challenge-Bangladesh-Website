@@ -1,3 +1,60 @@
+## Level 2 — Batch 089 (50 items)
+
+1. Palatial
+2. Palisade
+3. Palliation
+4. Pallor
+5. Paltry
+6. Pandering
+7. Panoply
+8. Paraphernalia
+9. Parsimony
+10. Patently
+11. Paternalistic
+12. Patronise
+13. Patronising
+14. Penitence
+15. Penury
+16. Perplexity
+17. Perspicacity
+18. Pertinacity
+19. Perturbation
+20. Pervasiveness
+21. Philanthropic
+22. Philatelist
+23. Philately
+24. Philistine
+25. Philology
+26. Philological
+27. Piety
+28. Placid
+29. Placidity
+30. Plaintive
+31. Plausible
+32. Plausibility
+33. Plenitude
+34. Pliancy
+35. Plinth
+36. Ploy
+37. Poignancy
+38. Polemical
+39. Portent
+40. Portentous
+41. Posthumous
+42. Postulate
+43. Postulation
+44. Pragmatism
+45. Precariously
+46. Precariousness
+47. Precedent
+48. Precedence
+49. Preceptor
+50. Precipitous
+
+Batch 089 contains 150 contextual English example sentences with Bengali translations. The headwords were checked against the currently documented Vocabulary Register; no exact duplicates were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
+---
+
 **Level 2 — Batch 088 (50 items)**
 
 1. Obscenity
