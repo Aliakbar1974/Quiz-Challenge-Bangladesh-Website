@@ -178,6 +178,63 @@
 
 # Vocabulary Library — Master Duplicate Register
 
+## Level 2 — Batch 085 (50 items)
+
+1. Labyrinthine
+2. Laceration
+3. Lacklustre
+4. Laconically
+5. Laconicism
+6. Lamentable
+7. Lamentation
+8. Languidly
+9. Languishing
+10. Languor
+11. Languorous
+12. Larcenous
+13. Larder
+14. Lasciviously
+15. Lassitude
+16. Latency
+17. Laudable
+18. Laudably
+19. Laudatory
+20. Laudation
+21. Laureate
+22. Laxity
+23. Laxative
+24. Leery
+25. Legible
+26. Legibility
+27. Legitimize
+28. Lenient
+29. Leniency
+30. Lethargy
+31. Leverage
+32. Leviathan
+33. Liable
+34. Liaison
+35. Liberalize
+36. Libertarian
+37. Libertine
+38. Lifeless
+39. Lilt
+40. Litigant
+41. Litigation
+42. Litigious
+43. Loath
+44. Loathsome
+45. Loquacity
+46. Lucidity
+47. Ludicrous
+48. Lush
+49. Lustre
+50. Lyrical
+
+Batch 085 contains 50 L vocabulary headwords, each with Bengali meaning, English synonyms, a simple definition, three contextual English example sentences with Bengali translations, and a Cambridge Dictionary link. The list was checked against the headwords currently documented in the Vocabulary Register; no exact headword collisions were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
+
+
 ## Level 2 — Batch 084 (50 items)
 
 1. Keepsake
