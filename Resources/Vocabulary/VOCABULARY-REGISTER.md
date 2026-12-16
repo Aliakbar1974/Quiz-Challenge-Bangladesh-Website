@@ -178,6 +178,63 @@
 
 # Vocabulary Library — Master Duplicate Register
 
+## Level 2 — Batch 087 (50 items)
+
+1. Namely
+2. Namesake
+3. Napkin
+4. Narrate
+5. Narration
+6. Narrator
+7. Narrow
+8. Narrowly
+9. Narrowness
+10. Nautilus
+11. Naysayer
+12. Neatly
+13. Neat
+14. Nebula
+15. Nebular
+16. Necessarily
+17. Necklace
+18. Necktie
+19. Needlework
+20. Needlepoint
+21. Negligently
+22. Negotiation
+23. Neighbourhood
+24. Neighbouring
+25. Neighbourly
+26. Nemesis
+27. Neon
+28. Neonatal
+29. Neonate
+30. Nervy
+31. Nest
+32. Nestled
+33. Nesting
+34. Net
+35. Nethermost
+36. Netting
+37. Network
+38. Networker
+39. Neural
+40. Neuralgia
+41. Neuralgic
+42. Neurology
+43. Neurological
+44. Neurologist
+45. Neuroscience
+46. Neuroscientist
+47. Neurotic
+48. Neutron
+49. Newlywed
+50. Newsagent
+
+Batch 087 contains 50 N vocabulary headwords, each with Bengali meaning, English synonyms, a simple definition, three contextual English example sentences with Bengali translations, and a Cambridge Dictionary link. These headwords were checked against the currently documented Vocabulary Register; no exact collisions were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
+
+
 ## Level 2 — Batch 086 (50 items)
 
 1. Magnanimity
