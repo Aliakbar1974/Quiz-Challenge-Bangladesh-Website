@@ -1,3 +1,60 @@
+## Level 2 — Batch 092 (50 items)
+
+1. Sacrosanct
+2. Sacrilege
+3. Sacrilegious
+4. Salubrious
+5. Sanctimonious
+6. Sanctity
+7. Sanguinary
+8. Satirical
+9. Satire
+10. Scathing
+11. Scintilla
+12. Scintillate
+13. Scourge
+14. Scrupulosity
+15. Scurrilous
+16. Sedulous
+17. Sedulity
+18. Semblance
+19. Sentient
+20. Serendipity
+21. Serendipitous
+22. Serene
+23. Serenity
+24. Simile
+25. Simper
+26. Simulacrum
+27. Sinecure
+28. Sisyphean
+29. Skulduggery
+30. Solace
+31. Solemnity
+32. Solicit
+33. Solvent
+34. Somnolent
+35. Sonorous
+36. Sophisticated
+37. Sporadic
+38. Spontaneity
+39. Staunch
+40. Stentorian
+41. Stipulate
+42. Stipulation
+43. Stoicism
+44. Stricture
+45. Stringent
+46. Strenuous
+47. Substantiate
+48. Subterfuge
+49. Succumb
+50. Surreptitious
+
+Batch 092 contains 150 example sentences with Bengali translations. The headwords were checked against the currently documented Vocabulary Register; no exact duplicates were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
+---
+
 ## Level 2 — Batch 091 (50 items)
 
 1. Rancour
