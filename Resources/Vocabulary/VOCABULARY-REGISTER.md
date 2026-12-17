@@ -1,3 +1,60 @@
+## Level 2 — Batch 091 (50 items)
+
+1. Rancour
+2. Rapacity
+3. Rapport
+4. Rapporteur
+5. Rapt
+6. Rapture
+7. Rapturous
+8. Rarefaction
+9. Rarefy
+10. Rashness
+11. Rationale
+12. Rationalise
+13. Rationalisation
+14. Raucous
+15. Ravenous
+16. Recalcitrance
+17. Recidivism
+18. Recidivist
+19. Reciprocity
+20. Reciprocate
+21. Reclamation
+22. Reclusive
+23. Reconciliation
+24. Reconstitute
+25. Recrimination
+26. Rectitude
+27. Rectify
+28. Rectification
+29. Recumbent
+30. Redolent
+31. Redolence
+32. Redress
+33. Redundancy
+34. Refutation
+35. Regale
+36. Regalia
+37. Regenerate
+38. Regeneration
+39. Regime
+40. Regimen
+41. Repatriation
+42. Reprieve
+43. Reprisal
+44. Reprobate
+45. Requisite
+46. Resilience
+47. Resilient
+48. Resurgence
+49. Retrospective
+50. Reverberate
+
+Batch 091 contains 150 example sentences with Bengali translations. The headwords were checked against the currently documented Vocabulary Register; no exact duplicates were found. Some older batches remain incompletely registered, so this check cannot guarantee the absence of duplicates in unregistered legacy pages.
+
+---
+
 ## Level 2 — Batch 090 (50 items)
 
 1. Quackery
